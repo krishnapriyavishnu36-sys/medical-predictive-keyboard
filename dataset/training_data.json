@@ -1,0 +1,2153 @@
+{
+    "texts": [
+        "I am going to school.",
+        "I am going to work.",
+        "I am going to market.",
+        "I am going home.",
+        "I am going to the office.",
+        "I am going to the hospital.",
+        "I am going to the library.",
+        "I am going to meet my friend.",
+        "I am learning machine learning.",
+        "I am learning natural language processing.",
+        "I am learning Python programming.",
+        "I am learning C++ programming.",
+        "I am working on a new project.",
+        "I am developing a predictive keyboard.",
+        "I am writing Python code.",
+        "I am writing C++ code.",
+        "I am building a software application.",
+        "I am interested in artificial intelligence.",
+        "I am interested in data science.",
+        "I am happy to learn new things.",
+        "I am ready to start working.",
+        "I want to learn Python.",
+        "I want to learn C++.",
+        "I want to build a predictive keyboard.",
+        "I want to improve my programming skills.",
+        "I want to develop machine learning models.",
+        "I want to become a software engineer.",
+        "I want to understand natural language processing.",
+        "I want to create useful applications.",
+        "I want to practice coding every day.",
+        "I like learning new technologies.",
+        "I like building new projects.",
+        "I like programming in Python.",
+        "I like programming in C++.",
+        "I like reading technical books.",
+        "I like solving programming problems.",
+        "I like working with data.",
+        "I like developing applications.",
+        "How are you today?",
+        "How are you doing?",
+        "How is your project going?",
+        "What are you doing today?",
+        "What is your name?",
+        "What is your favorite programming language?",
+        "What are you learning now?",
+        "Where are you going today?",
+        "When are you coming home?",
+        "Can you help me with this project?",
+        "Can you explain this concept?",
+        "Can you write a Python program?",
+        "Can you open the application?",
+        "Please help me understand this.",
+        "Please send me the details.",
+        "Please check the output.",
+        "Please explain the code.",
+        "The weather is very nice today.",
+        "The weather is very cold today.",
+        "The computer is working properly.",
+        "The application is running successfully.",
+        "The program is producing correct output.",
+        "The model is learning from data.",
+        "The model can predict the next word.",
+        "The system uses natural language processing.",
+        "The system is designed for users.",
+        "Python is a programming language.",
+        "Python is useful for machine learning.",
+        "Python is easy to learn.",
+        "Python is widely used in data science.",
+        "Python supports artificial intelligence.",
+        "C++ is a powerful programming language.",
+        "C++ is used for software development.",
+        "C++ provides high performance.",
+        "Machine learning is interesting.",
+        "Machine learning is a part of artificial intelligence.",
+        "Natural language processing is interesting.",
+        "Natural language processing helps computers understand text.",
+        "Data science is an exciting field.",
+        "Artificial intelligence is changing the world.",
+        "Software development requires problem solving.",
+        "Programming improves logical thinking.",
+        "Learning new skills takes time.",
+        "Practice makes programming easier.",
+        "Today I am learning something new.",
+        "Today I am working on my project.",
+        "Tomorrow I will continue learning.",
+        "Tomorrow I will write more code.",
+        "I will complete this project.",
+        "I will test the application.",
+        "I will improve the model.",
+        "I will learn something useful.",
+        "Thank you for your help.",
+        "Thank you very much.",
+        "Good morning everyone.",
+        "Good afternoon everyone.",
+        "Good evening everyone.",
+        "Have a nice day.",
+        "See you tomorrow.",
+        "krishna priya babu"
+    ],
+    "proper_names": [
+        "Krishna Priya Babu"
+    ],
+    "medical_vocabulary": {
+        "general_medicine": {
+            "anatomy": [
+                "head",
+                "neck",
+                "chest",
+                "abdomen",
+                "back",
+                "upper limb",
+                "lower limb",
+                "skin",
+                "lymph node"
+            ],
+            "abbreviations": [
+                "BP",
+                "HR",
+                "RR",
+                "SpO2",
+                "BMI",
+                "CBC",
+                "CMP",
+                "CRP",
+                "ESR",
+                "ECG"
+            ],
+            "measurements": [
+                "blood pressure",
+                "heart rate",
+                "respiratory rate",
+                "oxygen saturation",
+                "body temperature",
+                "body mass index"
+            ],
+            "procedures": [
+                "physical examination",
+                "history taking",
+                "medication review",
+                "clinical assessment"
+            ],
+            "annotation_phrases": [
+                "chief complaint",
+                "history of present illness",
+                "past medical history",
+                "physical examination",
+                "clinical assessment",
+                "plan of care",
+                "No evidence of focal lesion",
+                "No evidence of free fluid",
+                "No evidence of hydronephrosis",
+                "Liver is normal in size and echotexture",
+                "Gallbladder is well distended",
+                "No evidence of biliary dilatation"
+            ]
+        },
+        "family_medicine_primary_care": {
+            "anatomy": [
+                "head",
+                "neck",
+                "chest",
+                "abdomen",
+                "back",
+                "skin",
+                "joint"
+            ],
+            "abbreviations": [
+                "BP",
+                "HR",
+                "RR",
+                "BMI",
+                "URI",
+                "UTI",
+                "DM",
+                "HTN"
+            ],
+            "measurements": [
+                "blood pressure",
+                "pulse rate",
+                "temperature",
+                "weight",
+                "height",
+                "BMI"
+            ],
+            "procedures": [
+                "health screening",
+                "vaccination",
+                "wound care",
+                "preventive examination"
+            ],
+            "annotation_phrases": [
+                "routine follow-up",
+                "preventive health visit",
+                "medication reconciliation",
+                "follow-up advised"
+            ]
+        },
+        "emergency_medicine": {
+            "anatomy": [
+                "airway",
+                "chest",
+                "abdomen",
+                "pelvis",
+                "spine",
+                "head",
+                "limb"
+            ],
+            "abbreviations": [
+                "ABC",
+                "GCS",
+                "AVPU",
+                "BP",
+                "HR",
+                "RR",
+                "SpO2",
+                "ECG",
+                "CPR"
+            ],
+            "measurements": [
+                "Glasgow Coma Scale",
+                "blood pressure",
+                "heart rate",
+                "oxygen saturation",
+                "pain score",
+                "capillary refill time"
+            ],
+            "procedures": [
+                "triage",
+                "airway assessment",
+                "intravenous access",
+                "wound closure",
+                "resuscitation",
+                "splinting"
+            ],
+            "annotation_phrases": [
+                "time of arrival",
+                "triage category",
+                "presenting complaint",
+                "primary survey",
+                "secondary survey",
+                "treatment initiated",
+                "disposition"
+            ]
+        },
+        "cardiology": {
+            "anatomy": [
+                "left ventricle",
+                "right ventricle",
+                "left atrium",
+                "right atrium",
+                "interventricular septum",
+                "interatrial septum",
+                "aortic valve",
+                "mitral valve",
+                "tricuspid valve",
+                "pulmonary valve",
+                "aorta",
+                "pulmonary artery",
+                "pericardium",
+                "coronary artery"
+            ],
+            "abbreviations": [
+                "LV",
+                "RV",
+                "LA",
+                "RA",
+                "IVS",
+                "IAS",
+                "LVEF",
+                "EF",
+                "ECG",
+                "EKG",
+                "CAD",
+                "MI",
+                "AF",
+                "SVT",
+                "VT",
+                "AV",
+                "MV",
+                "TV",
+                "PV"
+            ],
+            "measurements": [
+                "ejection fraction",
+                "fractional shortening",
+                "left ventricular end diastolic diameter",
+                "left ventricular end systolic diameter",
+                "left atrial volume",
+                "TAPSE",
+                "aortic root diameter",
+                "peak velocity",
+                "mean gradient"
+            ],
+            "procedures": [
+                "electrocardiogram",
+                "echocardiography",
+                "stress test",
+                "Holter monitoring",
+                "coronary angiography",
+                "cardiac catheterization"
+            ],
+            "annotation_phrases": [
+                "cardiac rhythm",
+                "heart rate",
+                "left ventricular function",
+                "right ventricular function",
+                "valvular assessment",
+                "Doppler assessment",
+                "pericardial assessment"
+            ]
+        },
+        "cardiothoracic_surgery": {
+            "anatomy": [
+                "heart",
+                "aorta",
+                "coronary artery",
+                "aortic valve",
+                "mitral valve",
+                "lung",
+                "pleura",
+                "mediastinum"
+            ],
+            "abbreviations": [
+                "CABG",
+                "AVR",
+                "MVR",
+                "TAVR",
+                "VATS",
+                "CPB",
+                "ICU"
+            ],
+            "measurements": [
+                "graft diameter",
+                "drain output",
+                "chest tube output",
+                "oxygen saturation",
+                "blood loss"
+            ],
+            "procedures": [
+                "coronary artery bypass grafting",
+                "valve repair",
+                "valve replacement",
+                "thoracotomy",
+                "video assisted thoracoscopic surgery"
+            ],
+            "annotation_phrases": [
+                "operative findings",
+                "procedure performed",
+                "graft assessment",
+                "postoperative review",
+                "drain status"
+            ]
+        },
+        "pulmonology_respiratory": {
+            "anatomy": [
+                "trachea",
+                "right main bronchus",
+                "left main bronchus",
+                "bronchiole",
+                "right lung",
+                "left lung",
+                "pleura",
+                "diaphragm",
+                "alveolus"
+            ],
+            "abbreviations": [
+                "COPD",
+                "asthma",
+                "ILD",
+                "PE",
+                "PFT",
+                "FEV1",
+                "FVC",
+                "DLCO",
+                "ABG",
+                "CPAP",
+                "BiPAP"
+            ],
+            "measurements": [
+                "FEV1",
+                "FVC",
+                "FEV1/FVC ratio",
+                "peak expiratory flow",
+                "oxygen saturation",
+                "respiratory rate"
+            ],
+            "procedures": [
+                "spirometry",
+                "bronchoscopy",
+                "pulmonary function test",
+                "thoracentesis",
+                "sputum analysis"
+            ],
+            "annotation_phrases": [
+                "breath sounds",
+                "respiratory examination",
+                "pulmonary function assessment",
+                "oxygen requirement",
+                "chest examination"
+            ]
+        },
+        "gastroenterology": {
+            "anatomy": [
+                "oesophagus",
+                "esophagus",
+                "stomach",
+                "duodenum",
+                "jejunum",
+                "ileum",
+                "small intestine",
+                "colon",
+                "rectum",
+                "anus",
+                "pancreas",
+                "gallbladder"
+            ],
+            "abbreviations": [
+                "GERD",
+                "IBD",
+                "IBS",
+                "PUD",
+                "ERCP",
+                "EUS",
+                "EGD",
+                "GI"
+            ],
+            "measurements": [
+                "liver span",
+                "spleen size",
+                "bowel wall thickness",
+                "polyp size",
+                "lesion size"
+            ],
+            "procedures": [
+                "upper gastrointestinal endoscopy",
+                "colonoscopy",
+                "endoscopic ultrasound",
+                "ERCP",
+                "capsule endoscopy"
+            ],
+            "annotation_phrases": [
+                "abdominal examination",
+                "endoscopic findings",
+                "mucosal appearance",
+                "biopsy obtained",
+                "follow-up endoscopy"
+            ]
+        },
+        "hepatology": {
+            "anatomy": [
+                "liver",
+                "hepatic lobe",
+                "portal vein",
+                "hepatic vein",
+                "bile duct",
+                "gallbladder",
+                "spleen"
+            ],
+            "abbreviations": [
+                "LFT",
+                "ALT",
+                "AST",
+                "ALP",
+                "GGT",
+                "HBV",
+                "HCV",
+                "INR",
+                "MELD"
+            ],
+            "measurements": [
+                "liver span",
+                "portal vein diameter",
+                "spleen length",
+                "bilirubin level",
+                "albumin level"
+            ],
+            "procedures": [
+                "liver function testing",
+                "liver biopsy",
+                "transient elastography",
+                "paracentesis"
+            ],
+            "annotation_phrases": [
+                "liver assessment",
+                "portal venous assessment",
+                "hepatic function review",
+                "fibrosis assessment"
+            ]
+        },
+        "nephrology": {
+            "anatomy": [
+                "right kidney",
+                "left kidney",
+                "renal cortex",
+                "renal medulla",
+                "renal pelvis",
+                "ureter",
+                "urinary bladder",
+                "glomerulus"
+            ],
+            "abbreviations": [
+                "AKI",
+                "CKD",
+                "ESRD",
+                "GFR",
+                "eGFR",
+                "RRT",
+                "HD",
+                "PD",
+                "UACR"
+            ],
+            "measurements": [
+                "serum creatinine",
+                "eGFR",
+                "urine output",
+                "urine albumin creatinine ratio",
+                "kidney length"
+            ],
+            "procedures": [
+                "urinalysis",
+                "renal biopsy",
+                "hemodialysis",
+                "peritoneal dialysis",
+                "renal ultrasound"
+            ],
+            "annotation_phrases": [
+                "renal function review",
+                "fluid status",
+                "dialysis access assessment",
+                "urine output monitoring"
+            ]
+        },
+        "urology": {
+            "anatomy": [
+                "kidney",
+                "ureter",
+                "urinary bladder",
+                "urethra",
+                "prostate",
+                "testis",
+                "epididymis",
+                "penis",
+                "pelvic floor"
+            ],
+            "abbreviations": [
+                "BPH",
+                "PSA",
+                "TURP",
+                "TURBT",
+                "UTI",
+                "PVR",
+                "KUB"
+            ],
+            "measurements": [
+                "prostate volume",
+                "post void residual",
+                "kidney length",
+                "bladder volume",
+                "urine flow rate"
+            ],
+            "procedures": [
+                "cystoscopy",
+                "uroflowmetry",
+                "prostate biopsy",
+                "ureteroscopy",
+                "catheterization"
+            ],
+            "annotation_phrases": [
+                "urinary symptoms",
+                "voiding assessment",
+                "prostate assessment",
+                "post void residual measurement"
+            ]
+        },
+        "neurology": {
+            "anatomy": [
+                "cerebrum",
+                "cerebellum",
+                "brainstem",
+                "frontal lobe",
+                "parietal lobe",
+                "temporal lobe",
+                "occipital lobe",
+                "spinal cord",
+                "peripheral nerve"
+            ],
+            "abbreviations": [
+                "CNS",
+                "PNS",
+                "CVA",
+                "TIA",
+                "EEG",
+                "EMG",
+                "NCV",
+                "GCS",
+                "MS",
+                "PD"
+            ],
+            "measurements": [
+                "Glasgow Coma Scale",
+                "muscle power",
+                "reflex grade",
+                "pupil size",
+                "nerve conduction velocity"
+            ],
+            "procedures": [
+                "electroencephalography",
+                "electromyography",
+                "nerve conduction study",
+                "lumbar puncture",
+                "neurological examination"
+            ],
+            "annotation_phrases": [
+                "cranial nerve examination",
+                "motor examination",
+                "sensory examination",
+                "reflex examination",
+                "coordination assessment",
+                "gait assessment"
+            ]
+        },
+        "neurosurgery": {
+            "anatomy": [
+                "brain",
+                "cerebral hemisphere",
+                "ventricle",
+                "meninges",
+                "dura mater",
+                "spinal cord",
+                "vertebra",
+                "intervertebral disc"
+            ],
+            "abbreviations": [
+                "ICP",
+                "EVD",
+                "VP shunt",
+                "CNS",
+                "GCS",
+                "ACDF",
+                "craniotomy"
+            ],
+            "measurements": [
+                "intracranial pressure",
+                "lesion dimensions",
+                "midline shift",
+                "ventricular size",
+                "spinal canal diameter"
+            ],
+            "procedures": [
+                "craniotomy",
+                "laminectomy",
+                "spinal fusion",
+                "ventriculoperitoneal shunt",
+                "external ventricular drainage"
+            ],
+            "annotation_phrases": [
+                "preoperative assessment",
+                "postoperative neurological status",
+                "wound assessment",
+                "imaging reviewed"
+            ]
+        },
+        "orthopedics": {
+            "anatomy": [
+                "humerus",
+                "radius",
+                "ulna",
+                "femur",
+                "tibia",
+                "fibula",
+                "pelvis",
+                "vertebra",
+                "joint",
+                "cartilage",
+                "ligament",
+                "tendon"
+            ],
+            "abbreviations": [
+                "ORIF",
+                "CRIF",
+                "THA",
+                "TKA",
+                "ACL",
+                "PCL",
+                "ROM",
+                "OA",
+                "AVN"
+            ],
+            "measurements": [
+                "limb length",
+                "range of motion",
+                "joint space width",
+                "fracture displacement",
+                "angulation"
+            ],
+            "procedures": [
+                "fracture fixation",
+                "joint replacement",
+                "arthroscopy",
+                "cast application",
+                "joint aspiration"
+            ],
+            "annotation_phrases": [
+                "site of pain",
+                "range of motion",
+                "neurovascular status",
+                "weight bearing status",
+                "fracture alignment"
+            ]
+        },
+        "rheumatology": {
+            "anatomy": [
+                "synovium",
+                "joint",
+                "cartilage",
+                "tendon",
+                "ligament",
+                "small joints of the hand",
+                "knee joint"
+            ],
+            "abbreviations": [
+                "RA",
+                "SLE",
+                "AS",
+                "PsA",
+                "OA",
+                "RF",
+                "ACPA",
+                "ANA",
+                "CRP",
+                "ESR"
+            ],
+            "measurements": [
+                "joint count",
+                "pain score",
+                "disease activity score",
+                "morning stiffness duration",
+                "CRP level"
+            ],
+            "procedures": [
+                "joint examination",
+                "joint aspiration",
+                "synovial fluid analysis",
+                "musculoskeletal ultrasound"
+            ],
+            "annotation_phrases": [
+                "joint tenderness",
+                "joint swelling",
+                "morning stiffness",
+                "disease activity assessment"
+            ]
+        },
+        "dermatology": {
+            "anatomy": [
+                "epidermis",
+                "dermis",
+                "subcutaneous tissue",
+                "hair follicle",
+                "nail plate",
+                "scalp",
+                "mucosa"
+            ],
+            "abbreviations": [
+                "BCC",
+                "SCC",
+                "AK",
+                "nevus",
+                "TBSA",
+                "DLE"
+            ],
+            "measurements": [
+                "lesion diameter",
+                "body surface area",
+                "ulcer dimensions",
+                "itch severity score"
+            ],
+            "procedures": [
+                "skin biopsy",
+                "dermoscopy",
+                "cryotherapy",
+                "excision",
+                "patch testing"
+            ],
+            "annotation_phrases": [
+                "lesion location",
+                "lesion morphology",
+                "skin examination",
+                "rash distribution",
+                "biopsy site"
+            ]
+        },
+        "ophthalmology": {
+            "anatomy": [
+                "cornea",
+                "iris",
+                "pupil",
+                "lens",
+                "retina",
+                "optic nerve",
+                "macula",
+                "conjunctiva",
+                "sclera",
+                "vitreous"
+            ],
+            "abbreviations": [
+                "IOP",
+                "VA",
+                "OCT",
+                "RAPD",
+                "IOL",
+                "AMD",
+                "DR",
+                "OD",
+                "OS",
+                "OU"
+            ],
+            "measurements": [
+                "visual acuity",
+                "intraocular pressure",
+                "corneal thickness",
+                "cup to disc ratio",
+                "retinal thickness"
+            ],
+            "procedures": [
+                "slit lamp examination",
+                "fundoscopy",
+                "optical coherence tomography",
+                "tonometry",
+                "visual field test"
+            ],
+            "annotation_phrases": [
+                "visual acuity recorded",
+                "anterior segment examination",
+                "fundus examination",
+                "intraocular pressure measured"
+            ]
+        },
+        "ent": {
+            "anatomy": [
+                "external ear",
+                "middle ear",
+                "inner ear",
+                "tympanic membrane",
+                "nasal cavity",
+                "paranasal sinus",
+                "pharynx",
+                "larynx",
+                "tonsil"
+            ],
+            "abbreviations": [
+                "ENT",
+                "OME",
+                "AOM",
+                "CSOM",
+                "DNS",
+                "OSA",
+                "FESS",
+                "BAHA"
+            ],
+            "measurements": [
+                "hearing threshold",
+                "tympanometric pressure",
+                "tonsil grade",
+                "airway diameter"
+            ],
+            "procedures": [
+                "otoscopy",
+                "nasal endoscopy",
+                "laryngoscopy",
+                "audiometry",
+                "tympanometry"
+            ],
+            "annotation_phrases": [
+                "ear examination",
+                "nasal examination",
+                "throat examination",
+                "hearing assessment",
+                "voice assessment"
+            ]
+        },
+        "obstetrics": {
+            "anatomy": [
+                "uterus",
+                "cervix",
+                "placenta",
+                "amniotic sac",
+                "fetus",
+                "umbilical cord",
+                "ovary",
+                "fallopian tube"
+            ],
+            "abbreviations": [
+                "LMP",
+                "EDD",
+                "GA",
+                "胎",
+                "FHR",
+                "EFW",
+                "BPD",
+                "HC",
+                "AC",
+                "FL",
+                "AFI",
+                "NST",
+                "CTG"
+            ],
+            "measurements": [
+                "gestational age",
+                "fetal heart rate",
+                "biparietal diameter",
+                "head circumference",
+                "abdominal circumference",
+                "femur length",
+                "estimated fetal weight",
+                "amniotic fluid index",
+                "cervical length"
+            ],
+            "procedures": [
+                "antenatal examination",
+                "obstetric ultrasound",
+                "non stress test",
+                "cardiotocography",
+                "amniocentesis"
+            ],
+            "annotation_phrases": [
+                "fetal presentation",
+                "placental location",
+                "fetal biometry",
+                "amniotic fluid assessment",
+                "cervical assessment"
+            ]
+        },
+        "gynecology": {
+            "anatomy": [
+                "uterus",
+                "endometrium",
+                "myometrium",
+                "cervix",
+                "ovary",
+                "fallopian tube",
+                "vagina",
+                "vulva",
+                "adnexa"
+            ],
+            "abbreviations": [
+                "TVS",
+                "TAUS",
+                "PCOS",
+                "PID",
+                "AUB",
+                "D&C",
+                "HSG",
+                "IUD"
+            ],
+            "measurements": [
+                "endometrial thickness",
+                "uterine dimensions",
+                "ovarian volume",
+                "follicle size",
+                "cervical length"
+            ],
+            "procedures": [
+                "pelvic examination",
+                "transvaginal ultrasound",
+                "Pap test",
+                "colposcopy",
+                "hysteroscopy",
+                "hysterosalpingography"
+            ],
+            "annotation_phrases": [
+                "uterine assessment",
+                "endometrial assessment",
+                "adnexal assessment",
+                "pelvic examination findings"
+            ]
+        },
+        "pediatrics": {
+            "anatomy": [
+                "fontanelle",
+                "growth plate",
+                "airway",
+                "heart",
+                "abdomen",
+                "hip joint",
+                "skin"
+            ],
+            "abbreviations": [
+                "NICU",
+                "PICU",
+                "APGAR",
+                "WHO",
+                "CDC",
+                "ORS",
+                "IMNCI"
+            ],
+            "measurements": [
+                "weight",
+                "length",
+                "height",
+                "head circumference",
+                "growth percentile",
+                "temperature"
+            ],
+            "procedures": [
+                "growth assessment",
+                "developmental screening",
+                "immunization",
+                "newborn examination"
+            ],
+            "annotation_phrases": [
+                "growth and development",
+                "feeding history",
+                "immunization status",
+                "developmental assessment"
+            ]
+        },
+        "neonatology": {
+            "anatomy": [
+                "fontanelle",
+                "umbilical stump",
+                "ductus arteriosus",
+                "foramen ovale",
+                "lung",
+                "retina"
+            ],
+            "abbreviations": [
+                "NICU",
+                "RDS",
+                "BPD",
+                "NEC",
+                "PDA",
+                "IVH",
+                "ROP",
+                "CPAP",
+                "HIE"
+            ],
+            "measurements": [
+                "birth weight",
+                "gestational age",
+                "head circumference",
+                "oxygen saturation",
+                "bilirubin level"
+            ],
+            "procedures": [
+                "newborn resuscitation",
+                "incubator care",
+                "phototherapy",
+                "retinal screening",
+                "umbilical line placement"
+            ],
+            "annotation_phrases": [
+                "birth history",
+                "feeding tolerance",
+                "respiratory support",
+                "temperature stability",
+                "newborn examination"
+            ]
+        },
+        "oncology": {
+            "anatomy": [
+                "primary tumour",
+                "lymph node",
+                "metastatic site",
+                "bone marrow",
+                "tumour bed",
+                "regional node"
+            ],
+            "abbreviations": [
+                "TNM",
+                "ECOG",
+                "RECIST",
+                "PET",
+                "CT",
+                "MRI",
+                "RT",
+                "chemo",
+                "BSA"
+            ],
+            "measurements": [
+                "tumour diameter",
+                "target lesion size",
+                "lymph node short axis",
+                "body surface area",
+                "performance status"
+            ],
+            "procedures": [
+                "biopsy",
+                "chemotherapy",
+                "radiotherapy",
+                "immunotherapy",
+                "tumour board review"
+            ],
+            "annotation_phrases": [
+                "tumour site",
+                "histopathology reviewed",
+                "staging assessment",
+                "treatment response assessment",
+                "follow-up plan"
+            ]
+        },
+        "hematology": {
+            "anatomy": [
+                "bone marrow",
+                "lymph node",
+                "spleen",
+                "peripheral blood",
+                "red blood cell",
+                "white blood cell",
+                "platelet"
+            ],
+            "abbreviations": [
+                "CBC",
+                "Hb",
+                "WBC",
+                "RBC",
+                "PLT",
+                "MCV",
+                "MCH",
+                "MCHC",
+                "PT",
+                "aPTT",
+                "INR"
+            ],
+            "measurements": [
+                "hemoglobin",
+                "white blood cell count",
+                "platelet count",
+                "hematocrit",
+                "reticulocyte count"
+            ],
+            "procedures": [
+                "peripheral smear",
+                "bone marrow aspiration",
+                "bone marrow biopsy",
+                "coagulation testing",
+                "blood transfusion"
+            ],
+            "annotation_phrases": [
+                "complete blood count reviewed",
+                "peripheral smear findings",
+                "coagulation profile reviewed",
+                "transfusion record"
+            ]
+        },
+        "endocrinology": {
+            "anatomy": [
+                "thyroid gland",
+                "parathyroid gland",
+                "pituitary gland",
+                "adrenal gland",
+                "pancreas",
+                "hypothalamus"
+            ],
+            "abbreviations": [
+                "DM",
+                "T1DM",
+                "T2DM",
+                "HbA1c",
+                "TSH",
+                "T3",
+                "T4",
+                "FT4",
+                "PTH",
+                "DKA"
+            ],
+            "measurements": [
+                "fasting glucose",
+                "postprandial glucose",
+                "HbA1c",
+                "TSH",
+                "free T4",
+                "serum calcium",
+                "body mass index"
+            ],
+            "procedures": [
+                "thyroid ultrasound",
+                "thyroid function testing",
+                "glucose monitoring",
+                "thyroid fine needle aspiration"
+            ],
+            "annotation_phrases": [
+                "glycemic control review",
+                "thyroid function review",
+                "endocrine assessment",
+                "foot examination"
+            ]
+        },
+        "infectious_disease": {
+            "anatomy": [
+                "bloodstream",
+                "lung",
+                "urinary tract",
+                "skin",
+                "soft tissue",
+                "central nervous system"
+            ],
+            "abbreviations": [
+                "HIV",
+                "HBV",
+                "HCV",
+                "TB",
+                "PCR",
+                "culture",
+                "MDR",
+                "AMR",
+                "CRP"
+            ],
+            "measurements": [
+                "temperature",
+                "white blood cell count",
+                "CRP",
+                "procalcitonin",
+                "viral load"
+            ],
+            "procedures": [
+                "blood culture",
+                "wound culture",
+                "PCR testing",
+                "isolation precautions",
+                "antimicrobial review"
+            ],
+            "annotation_phrases": [
+                "infection source assessment",
+                "culture result reviewed",
+                "antimicrobial plan",
+                "isolation status"
+            ]
+        },
+        "psychiatry": {
+            "anatomy": [
+                "brain",
+                "central nervous system"
+            ],
+            "abbreviations": [
+                "MSE",
+                "PHQ-9",
+                "GAD-7",
+                "OCD",
+                "PTSD",
+                "ADHD",
+                "ECT"
+            ],
+            "measurements": [
+                "PHQ-9 score",
+                "GAD-7 score",
+                "sleep duration",
+                "symptom severity score"
+            ],
+            "procedures": [
+                "mental status examination",
+                "psychological assessment",
+                "cognitive screening",
+                "psychotherapy session"
+            ],
+            "annotation_phrases": [
+                "presenting concerns",
+                "mental status examination",
+                "mood and affect",
+                "thought process",
+                "risk assessment",
+                "follow-up plan"
+            ]
+        },
+        "anesthesiology": {
+            "anatomy": [
+                "airway",
+                "trachea",
+                "spinal canal",
+                "epidural space",
+                "peripheral nerve"
+            ],
+            "abbreviations": [
+                "ASA",
+                "ETT",
+                "LMA",
+                "MAC",
+                "GA",
+                "SpO2",
+                "ECG",
+                "NIBP",
+                "TOF"
+            ],
+            "measurements": [
+                "blood pressure",
+                "heart rate",
+                "oxygen saturation",
+                "end tidal carbon dioxide",
+                "pain score"
+            ],
+            "procedures": [
+                "general anesthesia",
+                "regional anesthesia",
+                "spinal anesthesia",
+                "epidural anesthesia",
+                "airway management"
+            ],
+            "annotation_phrases": [
+                "pre-anesthesia assessment",
+                "airway assessment",
+                "anesthesia plan",
+                "intraoperative monitoring",
+                "post-anesthesia review"
+            ]
+        },
+        "general_surgery": {
+            "anatomy": [
+                "skin",
+                "subcutaneous tissue",
+                "abdominal wall",
+                "peritoneum",
+                "omentum",
+                "bowel",
+                "appendix",
+                "hernia"
+            ],
+            "abbreviations": [
+                "lap",
+                "LSCS",
+                "SSI",
+                "NGT",
+                "POD",
+                "OR"
+            ],
+            "measurements": [
+                "wound length",
+                "drain output",
+                "blood loss",
+                "lesion dimensions",
+                "fluid balance"
+            ],
+            "procedures": [
+                "appendectomy",
+                "cholecystectomy",
+                "hernia repair",
+                "wound debridement",
+                "laparotomy",
+                "laparoscopy"
+            ],
+            "annotation_phrases": [
+                "preoperative diagnosis",
+                "operative findings",
+                "procedure performed",
+                "postoperative review",
+                "wound status"
+            ]
+        },
+        "vascular_surgery": {
+            "anatomy": [
+                "carotid artery",
+                "aorta",
+                "femoral artery",
+                "popliteal artery",
+                "tibial artery",
+                "femoral vein",
+                "great saphenous vein"
+            ],
+            "abbreviations": [
+                "PAD",
+                "DVT",
+                "AAA",
+                "ABI",
+                "AVF",
+                "AVG",
+                "EVAR"
+            ],
+            "measurements": [
+                "ankle brachial index",
+                "vessel diameter",
+                "stenosis percentage",
+                "aneurysm diameter",
+                "flow velocity"
+            ],
+            "procedures": [
+                "vascular Doppler",
+                "angioplasty",
+                "stenting",
+                "bypass grafting",
+                "endovascular repair"
+            ],
+            "annotation_phrases": [
+                "pulse examination",
+                "peripheral perfusion",
+                "vascular access assessment",
+                "Doppler findings"
+            ]
+        },
+        "radiology": {
+            "anatomy": [
+                "brain",
+                "chest",
+                "abdomen",
+                "pelvis",
+                "spine",
+                "bone",
+                "joint",
+                "soft tissue",
+                "lymph node"
+            ],
+            "abbreviations": [
+                "CT",
+                "MRI",
+                "US",
+                "USG",
+                "XR",
+                "DR",
+                "CR",
+                "DICOM",
+                "PACS",
+                "IVC"
+            ],
+            "measurements": [
+                "length",
+                "width",
+                "height",
+                "diameter",
+                "volume",
+                "attenuation",
+                "signal intensity",
+                "lesion size"
+            ],
+            "procedures": [
+                "radiograph",
+                "computed tomography",
+                "magnetic resonance imaging",
+                "ultrasound",
+                "fluoroscopy",
+                "image guided biopsy"
+            ],
+            "annotation_phrases": [
+                "clinical indication",
+                "comparison study",
+                "technique",
+                "findings",
+                "impression",
+                "recommendation"
+            ]
+        },
+        "ultrasound_general": {
+            "anatomy": [
+                "liver",
+                "gallbladder",
+                "common bile duct",
+                "pancreas",
+                "spleen",
+                "right kidney",
+                "left kidney",
+                "urinary bladder",
+                "uterus",
+                "ovary",
+                "thyroid gland"
+            ],
+            "abbreviations": [
+                "US",
+                "USG",
+                "TAUS",
+                "TVS",
+                "Doppler",
+                "CBD",
+                "GB",
+                "RK",
+                "LK",
+                "PVR"
+            ],
+            "measurements": [
+                "length",
+                "width",
+                "anteroposterior diameter",
+                "wall thickness",
+                "volume",
+                "organ span",
+                "residual urine volume"
+            ],
+            "procedures": [
+                "abdominal ultrasound",
+                "pelvic ultrasound",
+                "transabdominal ultrasound",
+                "transvaginal ultrasound",
+                "Doppler ultrasound",
+                "ultrasound guided biopsy"
+            ],
+            "annotation_phrases": [
+                "organ dimensions",
+                "echogenicity",
+                "echo texture",
+                "wall thickness",
+                "vascularity",
+                "ultrasound findings"
+            ]
+        },
+        "echocardiography": {
+            "anatomy": [
+                "left ventricle",
+                "right ventricle",
+                "left atrium",
+                "right atrium",
+                "interventricular septum",
+                "interatrial septum",
+                "aortic valve",
+                "mitral valve",
+                "tricuspid valve",
+                "pulmonary valve",
+                "aortic root",
+                "ascending aorta",
+                "pulmonary artery",
+                "inferior vena cava",
+                "pericardium"
+            ],
+            "abbreviations": [
+                "LV",
+                "RV",
+                "LA",
+                "RA",
+                "IVS",
+                "IAS",
+                "AV",
+                "MV",
+                "TV",
+                "PV",
+                "LVOT",
+                "RVOT",
+                "IVC",
+                "SVC",
+                "EF",
+                "LVEF",
+                "TAPSE",
+                "LVEDD",
+                "LVESD"
+            ],
+            "measurements": [
+                "ejection fraction",
+                "fractional shortening",
+                "left ventricular end diastolic diameter",
+                "left ventricular end systolic diameter",
+                "left ventricular end diastolic volume",
+                "left ventricular end systolic volume",
+                "left atrial volume",
+                "right ventricular basal diameter",
+                "aortic root diameter",
+                "interventricular septal thickness",
+                "posterior wall thickness",
+                "TAPSE",
+                "peak velocity",
+                "mean gradient"
+            ],
+            "procedures": [
+                "transthoracic echocardiography",
+                "transesophageal echocardiography",
+                "stress echocardiography",
+                "two dimensional echocardiography",
+                "three dimensional echocardiography",
+                "M mode",
+                "color Doppler",
+                "pulsed wave Doppler",
+                "continuous wave Doppler",
+                "tissue Doppler imaging"
+            ],
+            "annotation_phrases": [
+                "parasternal long axis view",
+                "parasternal short axis view",
+                "apical four chamber view",
+                "apical two chamber view",
+                "apical three chamber view",
+                "apical five chamber view",
+                "subcostal view",
+                "suprasternal notch view",
+                "left ventricular function assessment",
+                "valvular assessment",
+                "Doppler assessment",
+                "pericardial assessment"
+            ]
+        },
+        "xray": {
+            "anatomy": [
+                "cervical spine",
+                "thoracic spine",
+                "lumbar spine",
+                "sacrum",
+                "coccyx",
+                "clavicle",
+                "scapula",
+                "humerus",
+                "radius",
+                "ulna",
+                "wrist",
+                "hand",
+                "pelvis",
+                "femur",
+                "knee",
+                "tibia",
+                "fibula",
+                "ankle",
+                "foot",
+                "ribs",
+                "lungs",
+                "heart"
+            ],
+            "abbreviations": [
+                "AP",
+                "PA",
+                "LAT",
+                "LL",
+                "RL",
+                "CXR",
+                "KUB",
+                "OD",
+                "oblique"
+            ],
+            "measurements": [
+                "cardiothoracic ratio",
+                "joint space width",
+                "cobb angle",
+                "fracture displacement",
+                "bone length"
+            ],
+            "procedures": [
+                "chest radiograph",
+                "abdomen radiograph",
+                "spine radiograph",
+                "limb radiograph",
+                "fluoroscopy"
+            ],
+            "annotation_phrases": [
+                "AP view",
+                "PA view",
+                "lateral view",
+                "oblique view",
+                "alignment",
+                "joint spaces",
+                "osseous structures",
+                "soft tissues"
+            ]
+        },
+        "ct_imaging": {
+            "anatomy": [
+                "cerebrum",
+                "cerebellum",
+                "brainstem",
+                "paranasal sinuses",
+                "lung",
+                "mediastinum",
+                "liver",
+                "pancreas",
+                "spleen",
+                "kidney",
+                "adrenal gland",
+                "bowel",
+                "pelvis",
+                "aorta"
+            ],
+            "abbreviations": [
+                "CT",
+                "HRCT",
+                "CECT",
+                "NCCT",
+                "CTA",
+                "CTPA",
+                "HU",
+                "MPR",
+                "MIP",
+                "VR"
+            ],
+            "measurements": [
+                "attenuation",
+                "Hounsfield units",
+                "lesion dimensions",
+                "organ dimensions",
+                "aortic diameter",
+                "nodule size"
+            ],
+            "procedures": [
+                "non contrast CT",
+                "contrast enhanced CT",
+                "CT angiography",
+                "high resolution CT",
+                "CT guided biopsy"
+            ],
+            "annotation_phrases": [
+                "clinical indication",
+                "scan protocol",
+                "contrast phase",
+                "axial images",
+                "coronal reformats",
+                "sagittal reformats",
+                "findings",
+                "impression"
+            ]
+        },
+        "mri_imaging": {
+            "anatomy": [
+                "cerebrum",
+                "cerebellum",
+                "brainstem",
+                "spinal cord",
+                "intervertebral disc",
+                "meniscus",
+                "ligament",
+                "tendon",
+                "cartilage",
+                "liver",
+                "uterus",
+                "prostate"
+            ],
+            "abbreviations": [
+                "MRI",
+                "T1WI",
+                "T2WI",
+                "FLAIR",
+                "DWI",
+                "ADC",
+                "STIR",
+                "GRE",
+                "SWI",
+                "MRA",
+                "MRV"
+            ],
+            "measurements": [
+                "lesion dimensions",
+                "disc height",
+                "canal diameter",
+                "cartilage thickness",
+                "signal intensity"
+            ],
+            "procedures": [
+                "brain MRI",
+                "spine MRI",
+                "MR angiography",
+                "MR venography",
+                "diffusion weighted imaging",
+                "contrast enhanced MRI"
+            ],
+            "annotation_phrases": [
+                "sequence protocol",
+                "T1 weighted images",
+                "T2 weighted images",
+                "diffusion restriction",
+                "signal characteristics",
+                "findings",
+                "impression"
+            ]
+        },
+        "mammography_breast_imaging": {
+            "anatomy": [
+                "breast",
+                "nipple",
+                "areola",
+                "fibroglandular tissue",
+                "axillary lymph node",
+                "pectoral muscle"
+            ],
+            "abbreviations": [
+                "BI-RADS",
+                "CC",
+                "MLO",
+                "DBT",
+                "US",
+                "MRI",
+                "FNA",
+                "FNAC"
+            ],
+            "measurements": [
+                "lesion size",
+                "mass dimensions",
+                "breast density",
+                "calcification distribution"
+            ],
+            "procedures": [
+                "screening mammography",
+                "diagnostic mammography",
+                "breast ultrasound",
+                "tomosynthesis",
+                "image guided breast biopsy"
+            ],
+            "annotation_phrases": [
+                "breast composition",
+                "mass description",
+                "calcification morphology",
+                "calcification distribution",
+                "axillary assessment",
+                "BI-RADS assessment"
+            ]
+        },
+        "pathology_histopathology": {
+            "anatomy": [
+                "tissue",
+                "epithelium",
+                "stroma",
+                "gland",
+                "lymph node",
+                "bone marrow",
+                "mucosa"
+            ],
+            "abbreviations": [
+                "H&E",
+                "IHC",
+                "ISH",
+                "FNA",
+                "FNAC",
+                "BMA",
+                "BMB",
+                "HPV"
+            ],
+            "measurements": [
+                "tumour size",
+                "depth of invasion",
+                "margin distance",
+                "mitotic count",
+                "lymph node count"
+            ],
+            "procedures": [
+                "biopsy",
+                "histopathology examination",
+                "immunohistochemistry",
+                "cytology",
+                "frozen section"
+            ],
+            "annotation_phrases": [
+                "specimen received",
+                "microscopic description",
+                "gross description",
+                "margin status",
+                "final diagnosis",
+                "ancillary studies"
+            ]
+        },
+        "microbiology": {
+            "anatomy": [
+                "blood",
+                "urine",
+                "sputum",
+                "stool",
+                "cerebrospinal fluid",
+                "wound swab",
+                "throat swab"
+            ],
+            "abbreviations": [
+                "Gram stain",
+                "AFB",
+                "TB",
+                "PCR",
+                "AST",
+                "MDR",
+                "ESBL",
+                "MRSA",
+                "VRE"
+            ],
+            "measurements": [
+                "colony count",
+                "minimum inhibitory concentration",
+                "organism count"
+            ],
+            "procedures": [
+                "culture and sensitivity",
+                "Gram staining",
+                "acid fast staining",
+                "molecular testing",
+                "antimicrobial susceptibility testing"
+            ],
+            "annotation_phrases": [
+                "specimen type",
+                "organism isolated",
+                "culture result",
+                "antibiotic susceptibility",
+                "preliminary report",
+                "final report"
+            ]
+        },
+        "dentistry": {
+            "anatomy": [
+                "incisor",
+                "canine",
+                "premolar",
+                "molar",
+                "gingiva",
+                "periodontal ligament",
+                "mandible",
+                "maxilla",
+                "pulp"
+            ],
+            "abbreviations": [
+                "DMFT",
+                "RCT",
+                "OPG",
+                "BPE",
+                "TMJ",
+                "CBCT"
+            ],
+            "measurements": [
+                "probing depth",
+                "tooth mobility grade",
+                "overjet",
+                "overbite",
+                "lesion size"
+            ],
+            "procedures": [
+                "dental examination",
+                "scaling",
+                "root canal treatment",
+                "tooth extraction",
+                "dental radiography"
+            ],
+            "annotation_phrases": [
+                "oral examination",
+                "dental charting",
+                "periodontal assessment",
+                "occlusion assessment",
+                "treatment plan"
+            ]
+        },
+        "rehabilitation_physiotherapy": {
+            "anatomy": [
+                "muscle",
+                "joint",
+                "tendon",
+                "ligament",
+                "nerve",
+                "spine",
+                "shoulder",
+                "hip",
+                "knee"
+            ],
+            "abbreviations": [
+                "ROM",
+                "ADL",
+                "IADL",
+                "TENS",
+                "FIM",
+                "MMT",
+                "gait"
+            ],
+            "measurements": [
+                "range of motion",
+                "manual muscle testing grade",
+                "walking distance",
+                "pain score",
+                "functional independence measure"
+            ],
+            "procedures": [
+                "physiotherapy assessment",
+                "gait training",
+                "strengthening exercise",
+                "range of motion exercise",
+                "electrotherapy"
+            ],
+            "annotation_phrases": [
+                "functional assessment",
+                "mobility status",
+                "gait assessment",
+                "exercise tolerance",
+                "rehabilitation goals"
+            ]
+        },
+        "nutrition_dietetics": {
+            "anatomy": [
+                "oral cavity",
+                "oesophagus",
+                "stomach",
+                "small intestine",
+                "large intestine",
+                "liver",
+                "pancreas"
+            ],
+            "abbreviations": [
+                "BMI",
+                "BMR",
+                "TEE",
+                "RDA",
+                "NPO",
+                "EN",
+                "PN"
+            ],
+            "measurements": [
+                "weight",
+                "height",
+                "BMI",
+                "waist circumference",
+                "energy requirement",
+                "protein requirement"
+            ],
+            "procedures": [
+                "nutrition screening",
+                "dietary assessment",
+                "enteral feeding review",
+                "parenteral nutrition review"
+            ],
+            "annotation_phrases": [
+                "dietary history",
+                "nutritional assessment",
+                "feeding plan",
+                "dietary counselling",
+                "nutrition follow-up"
+            ]
+        },
+        "critical_care_icu": {
+            "anatomy": [
+                "airway",
+                "lung",
+                "heart",
+                "kidney",
+                "brain",
+                "vascular access"
+            ],
+            "abbreviations": [
+                "ICU",
+                "CCU",
+                "GCS",
+                "ABG",
+                "ETT",
+                "CVC",
+                "NIV",
+                "PEEP",
+                "FiO2",
+                "MAP",
+                "SOFA"
+            ],
+            "measurements": [
+                "mean arterial pressure",
+                "oxygen saturation",
+                "FiO2",
+                "PEEP",
+                "urine output",
+                "fluid balance",
+                "lactate"
+            ],
+            "procedures": [
+                "mechanical ventilation",
+                "central venous catheterization",
+                "arterial line placement",
+                "vasopressor support",
+                "hemodynamic monitoring"
+            ],
+            "annotation_phrases": [
+                "airway status",
+                "ventilation settings",
+                "hemodynamic status",
+                "fluid balance",
+                "organ support",
+                "daily review"
+            ]
+        },
+        "obstetric_gynecologic_surgery": {
+            "anatomy": [
+                "uterus",
+                "cervix",
+                "ovary",
+                "fallopian tube",
+                "vagina",
+                "pelvic floor"
+            ],
+            "abbreviations": [
+                "LSCS",
+                "D&C",
+                "TAH",
+                "BSO",
+                "TLH",
+                "TVS"
+            ],
+            "measurements": [
+                "uterine size",
+                "cervical length",
+                "blood loss",
+                "drain output"
+            ],
+            "procedures": [
+                "caesarean section",
+                "hysterectomy",
+                "laparoscopy",
+                "hysteroscopy",
+                "dilation and curettage"
+            ],
+            "annotation_phrases": [
+                "operative findings",
+                "procedure performed",
+                "estimated blood loss",
+                "postoperative review"
+            ]
+        },
+        "transfusion_medicine": {
+            "anatomy": [
+                "blood",
+                "red blood cell",
+                "white blood cell",
+                "platelet",
+                "plasma",
+                "bone marrow"
+            ],
+            "abbreviations": [
+                "ABO",
+                "Rh",
+                "PRBC",
+                "FFP",
+                "platelet",
+                "DAT",
+                "IAT",
+                "crossmatch"
+            ],
+            "measurements": [
+                "hemoglobin",
+                "platelet count",
+                "INR",
+                "aPTT",
+                "blood component volume"
+            ],
+            "procedures": [
+                "blood grouping",
+                "crossmatching",
+                "component transfusion",
+                "transfusion reaction workup"
+            ],
+            "annotation_phrases": [
+                "component issued",
+                "compatibility confirmed",
+                "transfusion observation",
+                "reaction assessment"
+            ]
+        },
+        "palliative_care": {
+            "anatomy": [
+                "body",
+                "nervous system",
+                "respiratory system",
+                "gastrointestinal system"
+            ],
+            "abbreviations": [
+                "ECOG",
+                "PPS",
+                "DNR",
+                "DNACPR",
+                "PRN"
+            ],
+            "measurements": [
+                "pain score",
+                "symptom score",
+                "performance status",
+                "oral intake"
+            ],
+            "procedures": [
+                "symptom assessment",
+                "advance care planning",
+                "family meeting",
+                "supportive care review"
+            ],
+            "annotation_phrases": [
+                "symptom burden",
+                "comfort goals",
+                "patient preferences",
+                "family support",
+                "care plan review"
+            ]
+        }
+    }
+}

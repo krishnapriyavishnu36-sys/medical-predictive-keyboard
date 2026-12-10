@@ -1,0 +1,3761 @@
+{
+    "unigram": [
+        {
+            "word": "i",
+            "probability": 0.08812260536398467
+        },
+        {
+            "word": "am",
+            "probability": 0.044061302681992334
+        },
+        {
+            "word": "going",
+            "probability": 0.019157088122605363
+        },
+        {
+            "word": "to",
+            "probability": 0.03639846743295019
+        },
+        {
+            "word": "school",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "work",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "market",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "home",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "the",
+            "probability": 0.038314176245210725
+        },
+        {
+            "word": "office",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "hospital",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "library",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "meet",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "my",
+            "probability": 0.005747126436781609
+        },
+        {
+            "word": "friend",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "learning",
+            "probability": 0.028735632183908046
+        },
+        {
+            "word": "machine",
+            "probability": 0.009578544061302681
+        },
+        {
+            "word": "natural",
+            "probability": 0.009578544061302681
+        },
+        {
+            "word": "language",
+            "probability": 0.01532567049808429
+        },
+        {
+            "word": "processing",
+            "probability": 0.009578544061302681
+        },
+        {
+            "word": "python",
+            "probability": 0.019157088122605363
+        },
+        {
+            "word": "programming",
+            "probability": 0.0210727969348659
+        },
+        {
+            "word": "c",
+            "probability": 0.013409961685823755
+        },
+        {
+            "word": "working",
+            "probability": 0.009578544061302681
+        },
+        {
+            "word": "on",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "a",
+            "probability": 0.019157088122605363
+        },
+        {
+            "word": "new",
+            "probability": 0.011494252873563218
+        },
+        {
+            "word": "project",
+            "probability": 0.009578544061302681
+        },
+        {
+            "word": "developing",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "predictive",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "keyboard",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "writing",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "code",
+            "probability": 0.007662835249042145
+        },
+        {
+            "word": "building",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "software",
+            "probability": 0.007662835249042145
+        },
+        {
+            "word": "application",
+            "probability": 0.007662835249042145
+        },
+        {
+            "word": "interested",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "in",
+            "probability": 0.009578544061302681
+        },
+        {
+            "word": "artificial",
+            "probability": 0.007662835249042145
+        },
+        {
+            "word": "intelligence",
+            "probability": 0.007662835249042145
+        },
+        {
+            "word": "data",
+            "probability": 0.009578544061302681
+        },
+        {
+            "word": "science",
+            "probability": 0.005747126436781609
+        },
+        {
+            "word": "happy",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "learn",
+            "probability": 0.009578544061302681
+        },
+        {
+            "word": "things",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "ready",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "start",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "want",
+            "probability": 0.017241379310344827
+        },
+        {
+            "word": "build",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "improve",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "skills",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "develop",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "models",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "become",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "engineer",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "understand",
+            "probability": 0.005747126436781609
+        },
+        {
+            "word": "create",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "useful",
+            "probability": 0.005747126436781609
+        },
+        {
+            "word": "applications",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "practice",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "coding",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "every",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "day",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "like",
+            "probability": 0.01532567049808429
+        },
+        {
+            "word": "technologies",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "projects",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "reading",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "technical",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "books",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "solving",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "problems",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "with",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "how",
+            "probability": 0.005747126436781609
+        },
+        {
+            "word": "are",
+            "probability": 0.011494252873563218
+        },
+        {
+            "word": "you",
+            "probability": 0.02490421455938697
+        },
+        {
+            "word": "today",
+            "probability": 0.013409961685823755
+        },
+        {
+            "word": "doing",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "is",
+            "probability": 0.040229885057471264
+        },
+        {
+            "word": "your",
+            "probability": 0.007662835249042145
+        },
+        {
+            "word": "what",
+            "probability": 0.007662835249042145
+        },
+        {
+            "word": "name",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "favorite",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "now",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "where",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "when",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "coming",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "can",
+            "probability": 0.009578544061302681
+        },
+        {
+            "word": "help",
+            "probability": 0.005747126436781609
+        },
+        {
+            "word": "me",
+            "probability": 0.005747126436781609
+        },
+        {
+            "word": "this",
+            "probability": 0.007662835249042145
+        },
+        {
+            "word": "explain",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "concept",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "write",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "program",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "open",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "please",
+            "probability": 0.007662835249042145
+        },
+        {
+            "word": "send",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "details",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "check",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "output",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "weather",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "very",
+            "probability": 0.005747126436781609
+        },
+        {
+            "word": "nice",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "cold",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "computer",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "properly",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "running",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "successfully",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "producing",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "correct",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "model",
+            "probability": 0.005747126436781609
+        },
+        {
+            "word": "from",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "predict",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "next",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "word",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "system",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "uses",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "designed",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "for",
+            "probability": 0.007662835249042145
+        },
+        {
+            "word": "users",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "easy",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "widely",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "used",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "supports",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "powerful",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "development",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "provides",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "high",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "performance",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "interesting",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "part",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "of",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "helps",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "computers",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "text",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "an",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "exciting",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "field",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "changing",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "world",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "requires",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "problem",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "improves",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "logical",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "thinking",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "takes",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "time",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "makes",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "easier",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "something",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "tomorrow",
+            "probability": 0.005747126436781609
+        },
+        {
+            "word": "will",
+            "probability": 0.011494252873563218
+        },
+        {
+            "word": "continue",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "more",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "complete",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "test",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "thank",
+            "probability": 0.0038314176245210726
+        },
+        {
+            "word": "much",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "good",
+            "probability": 0.005747126436781609
+        },
+        {
+            "word": "morning",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "everyone",
+            "probability": 0.005747126436781609
+        },
+        {
+            "word": "afternoon",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "evening",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "have",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "see",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "krishna",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "priya",
+            "probability": 0.0019157088122605363
+        },
+        {
+            "word": "babu",
+            "probability": 0.0019157088122605363
+        }
+    ],
+    "bigram": [
+        {
+            "previous_word": "i",
+            "next_word": "am",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "am",
+            "next_word": "going",
+            "probability": 0.34782608695652173
+        },
+        {
+            "previous_word": "going",
+            "next_word": "to",
+            "probability": 0.7777777777777778
+        },
+        {
+            "previous_word": "to",
+            "next_word": "school",
+            "probability": 0.05263157894736842
+        },
+        {
+            "previous_word": "to",
+            "next_word": "work",
+            "probability": 0.05263157894736842
+        },
+        {
+            "previous_word": "to",
+            "next_word": "market",
+            "probability": 0.05263157894736842
+        },
+        {
+            "previous_word": "going",
+            "next_word": "home",
+            "probability": 0.1111111111111111
+        },
+        {
+            "previous_word": "to",
+            "next_word": "the",
+            "probability": 0.15789473684210525
+        },
+        {
+            "previous_word": "the",
+            "next_word": "office",
+            "probability": 0.05
+        },
+        {
+            "previous_word": "the",
+            "next_word": "hospital",
+            "probability": 0.05
+        },
+        {
+            "previous_word": "the",
+            "next_word": "library",
+            "probability": 0.05
+        },
+        {
+            "previous_word": "to",
+            "next_word": "meet",
+            "probability": 0.05263157894736842
+        },
+        {
+            "previous_word": "meet",
+            "next_word": "my",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "my",
+            "next_word": "friend",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "am",
+            "next_word": "learning",
+            "probability": 0.21739130434782608
+        },
+        {
+            "previous_word": "learning",
+            "next_word": "machine",
+            "probability": 0.08333333333333333
+        },
+        {
+            "previous_word": "machine",
+            "next_word": "learning",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "learning",
+            "next_word": "natural",
+            "probability": 0.08333333333333333
+        },
+        {
+            "previous_word": "natural",
+            "next_word": "language",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "language",
+            "next_word": "processing",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "learning",
+            "next_word": "python",
+            "probability": 0.08333333333333333
+        },
+        {
+            "previous_word": "python",
+            "next_word": "programming",
+            "probability": 0.125
+        },
+        {
+            "previous_word": "learning",
+            "next_word": "c",
+            "probability": 0.08333333333333333
+        },
+        {
+            "previous_word": "c",
+            "next_word": "programming",
+            "probability": 0.2
+        },
+        {
+            "previous_word": "am",
+            "next_word": "working",
+            "probability": 0.08695652173913043
+        },
+        {
+            "previous_word": "working",
+            "next_word": "on",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "on",
+            "next_word": "a",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "a",
+            "next_word": "new",
+            "probability": 0.1
+        },
+        {
+            "previous_word": "new",
+            "next_word": "project",
+            "probability": 0.2
+        },
+        {
+            "previous_word": "am",
+            "next_word": "developing",
+            "probability": 0.043478260869565216
+        },
+        {
+            "previous_word": "developing",
+            "next_word": "a",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "a",
+            "next_word": "predictive",
+            "probability": 0.2
+        },
+        {
+            "previous_word": "predictive",
+            "next_word": "keyboard",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "am",
+            "next_word": "writing",
+            "probability": 0.08695652173913043
+        },
+        {
+            "previous_word": "writing",
+            "next_word": "python",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "python",
+            "next_word": "code",
+            "probability": 0.125
+        },
+        {
+            "previous_word": "writing",
+            "next_word": "c",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "c",
+            "next_word": "code",
+            "probability": 0.2
+        },
+        {
+            "previous_word": "am",
+            "next_word": "building",
+            "probability": 0.043478260869565216
+        },
+        {
+            "previous_word": "building",
+            "next_word": "a",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "a",
+            "next_word": "software",
+            "probability": 0.2
+        },
+        {
+            "previous_word": "software",
+            "next_word": "application",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "am",
+            "next_word": "interested",
+            "probability": 0.08695652173913043
+        },
+        {
+            "previous_word": "interested",
+            "next_word": "in",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "in",
+            "next_word": "artificial",
+            "probability": 0.2
+        },
+        {
+            "previous_word": "artificial",
+            "next_word": "intelligence",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "in",
+            "next_word": "data",
+            "probability": 0.4
+        },
+        {
+            "previous_word": "data",
+            "next_word": "science",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "am",
+            "next_word": "happy",
+            "probability": 0.043478260869565216
+        },
+        {
+            "previous_word": "happy",
+            "next_word": "to",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "to",
+            "next_word": "learn",
+            "probability": 0.21052631578947367
+        },
+        {
+            "previous_word": "learn",
+            "next_word": "new",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "new",
+            "next_word": "things",
+            "probability": 0.2
+        },
+        {
+            "previous_word": "am",
+            "next_word": "ready",
+            "probability": 0.043478260869565216
+        },
+        {
+            "previous_word": "ready",
+            "next_word": "to",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "to",
+            "next_word": "start",
+            "probability": 0.05263157894736842
+        },
+        {
+            "previous_word": "start",
+            "next_word": "working",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "i",
+            "next_word": "want",
+            "probability": 0.1956521739130435
+        },
+        {
+            "previous_word": "want",
+            "next_word": "to",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "learn",
+            "next_word": "python",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "learn",
+            "next_word": "c",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "to",
+            "next_word": "build",
+            "probability": 0.05263157894736842
+        },
+        {
+            "previous_word": "build",
+            "next_word": "a",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "to",
+            "next_word": "improve",
+            "probability": 0.05263157894736842
+        },
+        {
+            "previous_word": "improve",
+            "next_word": "my",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "my",
+            "next_word": "programming",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "programming",
+            "next_word": "skills",
+            "probability": 0.1111111111111111
+        },
+        {
+            "previous_word": "to",
+            "next_word": "develop",
+            "probability": 0.05263157894736842
+        },
+        {
+            "previous_word": "develop",
+            "next_word": "machine",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "learning",
+            "next_word": "models",
+            "probability": 0.08333333333333333
+        },
+        {
+            "previous_word": "to",
+            "next_word": "become",
+            "probability": 0.05263157894736842
+        },
+        {
+            "previous_word": "become",
+            "next_word": "a",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "software",
+            "next_word": "engineer",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "to",
+            "next_word": "understand",
+            "probability": 0.05263157894736842
+        },
+        {
+            "previous_word": "understand",
+            "next_word": "natural",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "to",
+            "next_word": "create",
+            "probability": 0.05263157894736842
+        },
+        {
+            "previous_word": "create",
+            "next_word": "useful",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "useful",
+            "next_word": "applications",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "to",
+            "next_word": "practice",
+            "probability": 0.05263157894736842
+        },
+        {
+            "previous_word": "practice",
+            "next_word": "coding",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "coding",
+            "next_word": "every",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "every",
+            "next_word": "day",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "i",
+            "next_word": "like",
+            "probability": 0.17391304347826086
+        },
+        {
+            "previous_word": "like",
+            "next_word": "learning",
+            "probability": 0.125
+        },
+        {
+            "previous_word": "learning",
+            "next_word": "new",
+            "probability": 0.16666666666666666
+        },
+        {
+            "previous_word": "new",
+            "next_word": "technologies",
+            "probability": 0.2
+        },
+        {
+            "previous_word": "like",
+            "next_word": "building",
+            "probability": 0.125
+        },
+        {
+            "previous_word": "building",
+            "next_word": "new",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "new",
+            "next_word": "projects",
+            "probability": 0.2
+        },
+        {
+            "previous_word": "like",
+            "next_word": "programming",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "programming",
+            "next_word": "in",
+            "probability": 0.2222222222222222
+        },
+        {
+            "previous_word": "in",
+            "next_word": "python",
+            "probability": 0.2
+        },
+        {
+            "previous_word": "in",
+            "next_word": "c",
+            "probability": 0.2
+        },
+        {
+            "previous_word": "like",
+            "next_word": "reading",
+            "probability": 0.125
+        },
+        {
+            "previous_word": "reading",
+            "next_word": "technical",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "technical",
+            "next_word": "books",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "like",
+            "next_word": "solving",
+            "probability": 0.125
+        },
+        {
+            "previous_word": "solving",
+            "next_word": "programming",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "programming",
+            "next_word": "problems",
+            "probability": 0.1111111111111111
+        },
+        {
+            "previous_word": "like",
+            "next_word": "working",
+            "probability": 0.125
+        },
+        {
+            "previous_word": "working",
+            "next_word": "with",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "with",
+            "next_word": "data",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "like",
+            "next_word": "developing",
+            "probability": 0.125
+        },
+        {
+            "previous_word": "developing",
+            "next_word": "applications",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "how",
+            "next_word": "are",
+            "probability": 0.6666666666666666
+        },
+        {
+            "previous_word": "are",
+            "next_word": "you",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "you",
+            "next_word": "today",
+            "probability": 0.07692307692307693
+        },
+        {
+            "previous_word": "you",
+            "next_word": "doing",
+            "probability": 0.15384615384615385
+        },
+        {
+            "previous_word": "how",
+            "next_word": "is",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "is",
+            "next_word": "your",
+            "probability": 0.14285714285714285
+        },
+        {
+            "previous_word": "your",
+            "next_word": "project",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "project",
+            "next_word": "going",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "what",
+            "next_word": "are",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "doing",
+            "next_word": "today",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "what",
+            "next_word": "is",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "your",
+            "next_word": "name",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "your",
+            "next_word": "favorite",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "favorite",
+            "next_word": "programming",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "programming",
+            "next_word": "language",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "you",
+            "next_word": "learning",
+            "probability": 0.07692307692307693
+        },
+        {
+            "previous_word": "learning",
+            "next_word": "now",
+            "probability": 0.08333333333333333
+        },
+        {
+            "previous_word": "where",
+            "next_word": "are",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "you",
+            "next_word": "going",
+            "probability": 0.07692307692307693
+        },
+        {
+            "previous_word": "going",
+            "next_word": "today",
+            "probability": 0.1111111111111111
+        },
+        {
+            "previous_word": "when",
+            "next_word": "are",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "you",
+            "next_word": "coming",
+            "probability": 0.07692307692307693
+        },
+        {
+            "previous_word": "coming",
+            "next_word": "home",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "can",
+            "next_word": "you",
+            "probability": 0.8
+        },
+        {
+            "previous_word": "you",
+            "next_word": "help",
+            "probability": 0.07692307692307693
+        },
+        {
+            "previous_word": "help",
+            "next_word": "me",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "me",
+            "next_word": "with",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "with",
+            "next_word": "this",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "this",
+            "next_word": "project",
+            "probability": 0.6666666666666666
+        },
+        {
+            "previous_word": "you",
+            "next_word": "explain",
+            "probability": 0.07692307692307693
+        },
+        {
+            "previous_word": "explain",
+            "next_word": "this",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "this",
+            "next_word": "concept",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "you",
+            "next_word": "write",
+            "probability": 0.07692307692307693
+        },
+        {
+            "previous_word": "write",
+            "next_word": "a",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "a",
+            "next_word": "python",
+            "probability": 0.1
+        },
+        {
+            "previous_word": "python",
+            "next_word": "program",
+            "probability": 0.125
+        },
+        {
+            "previous_word": "you",
+            "next_word": "open",
+            "probability": 0.07692307692307693
+        },
+        {
+            "previous_word": "open",
+            "next_word": "the",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "the",
+            "next_word": "application",
+            "probability": 0.15
+        },
+        {
+            "previous_word": "please",
+            "next_word": "help",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "me",
+            "next_word": "understand",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "understand",
+            "next_word": "this",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "please",
+            "next_word": "send",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "send",
+            "next_word": "me",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "me",
+            "next_word": "the",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "the",
+            "next_word": "details",
+            "probability": 0.05
+        },
+        {
+            "previous_word": "please",
+            "next_word": "check",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "check",
+            "next_word": "the",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "the",
+            "next_word": "output",
+            "probability": 0.05
+        },
+        {
+            "previous_word": "please",
+            "next_word": "explain",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "explain",
+            "next_word": "the",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "the",
+            "next_word": "code",
+            "probability": 0.05
+        },
+        {
+            "previous_word": "the",
+            "next_word": "weather",
+            "probability": 0.1
+        },
+        {
+            "previous_word": "weather",
+            "next_word": "is",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "is",
+            "next_word": "very",
+            "probability": 0.09523809523809523
+        },
+        {
+            "previous_word": "very",
+            "next_word": "nice",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "nice",
+            "next_word": "today",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "very",
+            "next_word": "cold",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "cold",
+            "next_word": "today",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "the",
+            "next_word": "computer",
+            "probability": 0.05
+        },
+        {
+            "previous_word": "computer",
+            "next_word": "is",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "is",
+            "next_word": "working",
+            "probability": 0.047619047619047616
+        },
+        {
+            "previous_word": "working",
+            "next_word": "properly",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "application",
+            "next_word": "is",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "is",
+            "next_word": "running",
+            "probability": 0.047619047619047616
+        },
+        {
+            "previous_word": "running",
+            "next_word": "successfully",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "the",
+            "next_word": "program",
+            "probability": 0.05
+        },
+        {
+            "previous_word": "program",
+            "next_word": "is",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "is",
+            "next_word": "producing",
+            "probability": 0.047619047619047616
+        },
+        {
+            "previous_word": "producing",
+            "next_word": "correct",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "correct",
+            "next_word": "output",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "the",
+            "next_word": "model",
+            "probability": 0.15
+        },
+        {
+            "previous_word": "model",
+            "next_word": "is",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "is",
+            "next_word": "learning",
+            "probability": 0.047619047619047616
+        },
+        {
+            "previous_word": "learning",
+            "next_word": "from",
+            "probability": 0.08333333333333333
+        },
+        {
+            "previous_word": "from",
+            "next_word": "data",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "model",
+            "next_word": "can",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "can",
+            "next_word": "predict",
+            "probability": 0.2
+        },
+        {
+            "previous_word": "predict",
+            "next_word": "the",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "the",
+            "next_word": "next",
+            "probability": 0.05
+        },
+        {
+            "previous_word": "next",
+            "next_word": "word",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "the",
+            "next_word": "system",
+            "probability": 0.1
+        },
+        {
+            "previous_word": "system",
+            "next_word": "uses",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "uses",
+            "next_word": "natural",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "system",
+            "next_word": "is",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "is",
+            "next_word": "designed",
+            "probability": 0.047619047619047616
+        },
+        {
+            "previous_word": "designed",
+            "next_word": "for",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "for",
+            "next_word": "users",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "python",
+            "next_word": "is",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "is",
+            "next_word": "a",
+            "probability": 0.14285714285714285
+        },
+        {
+            "previous_word": "a",
+            "next_word": "programming",
+            "probability": 0.1
+        },
+        {
+            "previous_word": "is",
+            "next_word": "useful",
+            "probability": 0.047619047619047616
+        },
+        {
+            "previous_word": "useful",
+            "next_word": "for",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "for",
+            "next_word": "machine",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "is",
+            "next_word": "easy",
+            "probability": 0.047619047619047616
+        },
+        {
+            "previous_word": "easy",
+            "next_word": "to",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "is",
+            "next_word": "widely",
+            "probability": 0.047619047619047616
+        },
+        {
+            "previous_word": "widely",
+            "next_word": "used",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "used",
+            "next_word": "in",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "python",
+            "next_word": "supports",
+            "probability": 0.125
+        },
+        {
+            "previous_word": "supports",
+            "next_word": "artificial",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "c",
+            "next_word": "is",
+            "probability": 0.4
+        },
+        {
+            "previous_word": "a",
+            "next_word": "powerful",
+            "probability": 0.1
+        },
+        {
+            "previous_word": "powerful",
+            "next_word": "programming",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "is",
+            "next_word": "used",
+            "probability": 0.047619047619047616
+        },
+        {
+            "previous_word": "used",
+            "next_word": "for",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "for",
+            "next_word": "software",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "software",
+            "next_word": "development",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "c",
+            "next_word": "provides",
+            "probability": 0.2
+        },
+        {
+            "previous_word": "provides",
+            "next_word": "high",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "high",
+            "next_word": "performance",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "learning",
+            "next_word": "is",
+            "probability": 0.16666666666666666
+        },
+        {
+            "previous_word": "is",
+            "next_word": "interesting",
+            "probability": 0.09523809523809523
+        },
+        {
+            "previous_word": "a",
+            "next_word": "part",
+            "probability": 0.1
+        },
+        {
+            "previous_word": "part",
+            "next_word": "of",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "of",
+            "next_word": "artificial",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "processing",
+            "next_word": "is",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "processing",
+            "next_word": "helps",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "helps",
+            "next_word": "computers",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "computers",
+            "next_word": "understand",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "understand",
+            "next_word": "text",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "science",
+            "next_word": "is",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "is",
+            "next_word": "an",
+            "probability": 0.047619047619047616
+        },
+        {
+            "previous_word": "an",
+            "next_word": "exciting",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "exciting",
+            "next_word": "field",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "intelligence",
+            "next_word": "is",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "is",
+            "next_word": "changing",
+            "probability": 0.047619047619047616
+        },
+        {
+            "previous_word": "changing",
+            "next_word": "the",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "the",
+            "next_word": "world",
+            "probability": 0.05
+        },
+        {
+            "previous_word": "development",
+            "next_word": "requires",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "requires",
+            "next_word": "problem",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "problem",
+            "next_word": "solving",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "programming",
+            "next_word": "improves",
+            "probability": 0.1111111111111111
+        },
+        {
+            "previous_word": "improves",
+            "next_word": "logical",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "logical",
+            "next_word": "thinking",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "new",
+            "next_word": "skills",
+            "probability": 0.2
+        },
+        {
+            "previous_word": "skills",
+            "next_word": "takes",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "takes",
+            "next_word": "time",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "practice",
+            "next_word": "makes",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "makes",
+            "next_word": "programming",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "programming",
+            "next_word": "easier",
+            "probability": 0.1111111111111111
+        },
+        {
+            "previous_word": "today",
+            "next_word": "i",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "learning",
+            "next_word": "something",
+            "probability": 0.08333333333333333
+        },
+        {
+            "previous_word": "something",
+            "next_word": "new",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "on",
+            "next_word": "my",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "my",
+            "next_word": "project",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "tomorrow",
+            "next_word": "i",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "i",
+            "next_word": "will",
+            "probability": 0.13043478260869565
+        },
+        {
+            "previous_word": "will",
+            "next_word": "continue",
+            "probability": 0.16666666666666666
+        },
+        {
+            "previous_word": "continue",
+            "next_word": "learning",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "will",
+            "next_word": "write",
+            "probability": 0.16666666666666666
+        },
+        {
+            "previous_word": "write",
+            "next_word": "more",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "more",
+            "next_word": "code",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "will",
+            "next_word": "complete",
+            "probability": 0.16666666666666666
+        },
+        {
+            "previous_word": "complete",
+            "next_word": "this",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "will",
+            "next_word": "test",
+            "probability": 0.16666666666666666
+        },
+        {
+            "previous_word": "test",
+            "next_word": "the",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "will",
+            "next_word": "improve",
+            "probability": 0.16666666666666666
+        },
+        {
+            "previous_word": "improve",
+            "next_word": "the",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "will",
+            "next_word": "learn",
+            "probability": 0.16666666666666666
+        },
+        {
+            "previous_word": "learn",
+            "next_word": "something",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "something",
+            "next_word": "useful",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "thank",
+            "next_word": "you",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "you",
+            "next_word": "for",
+            "probability": 0.07692307692307693
+        },
+        {
+            "previous_word": "for",
+            "next_word": "your",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "your",
+            "next_word": "help",
+            "probability": 0.25
+        },
+        {
+            "previous_word": "you",
+            "next_word": "very",
+            "probability": 0.07692307692307693
+        },
+        {
+            "previous_word": "very",
+            "next_word": "much",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "good",
+            "next_word": "morning",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "morning",
+            "next_word": "everyone",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "good",
+            "next_word": "afternoon",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "afternoon",
+            "next_word": "everyone",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "good",
+            "next_word": "evening",
+            "probability": 0.3333333333333333
+        },
+        {
+            "previous_word": "evening",
+            "next_word": "everyone",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "have",
+            "next_word": "a",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "a",
+            "next_word": "nice",
+            "probability": 0.1
+        },
+        {
+            "previous_word": "nice",
+            "next_word": "day",
+            "probability": 0.5
+        },
+        {
+            "previous_word": "see",
+            "next_word": "you",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "you",
+            "next_word": "tomorrow",
+            "probability": 0.07692307692307693
+        },
+        {
+            "previous_word": "krishna",
+            "next_word": "priya",
+            "probability": 1.0
+        },
+        {
+            "previous_word": "priya",
+            "next_word": "babu",
+            "probability": 1.0
+        }
+    ],
+    "trigram": [
+        {
+            "word1": "i",
+            "word2": "am",
+            "next_word": "going",
+            "probability": 0.34782608695652173
+        },
+        {
+            "word1": "am",
+            "word2": "going",
+            "next_word": "to",
+            "probability": 0.875
+        },
+        {
+            "word1": "going",
+            "word2": "to",
+            "next_word": "school",
+            "probability": 0.14285714285714285
+        },
+        {
+            "word1": "going",
+            "word2": "to",
+            "next_word": "work",
+            "probability": 0.14285714285714285
+        },
+        {
+            "word1": "going",
+            "word2": "to",
+            "next_word": "market",
+            "probability": 0.14285714285714285
+        },
+        {
+            "word1": "am",
+            "word2": "going",
+            "next_word": "home",
+            "probability": 0.125
+        },
+        {
+            "word1": "going",
+            "word2": "to",
+            "next_word": "the",
+            "probability": 0.42857142857142855
+        },
+        {
+            "word1": "to",
+            "word2": "the",
+            "next_word": "office",
+            "probability": 0.3333333333333333
+        },
+        {
+            "word1": "to",
+            "word2": "the",
+            "next_word": "hospital",
+            "probability": 0.3333333333333333
+        },
+        {
+            "word1": "to",
+            "word2": "the",
+            "next_word": "library",
+            "probability": 0.3333333333333333
+        },
+        {
+            "word1": "going",
+            "word2": "to",
+            "next_word": "meet",
+            "probability": 0.14285714285714285
+        },
+        {
+            "word1": "to",
+            "word2": "meet",
+            "next_word": "my",
+            "probability": 1.0
+        },
+        {
+            "word1": "meet",
+            "word2": "my",
+            "next_word": "friend",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "am",
+            "next_word": "learning",
+            "probability": 0.21739130434782608
+        },
+        {
+            "word1": "am",
+            "word2": "learning",
+            "next_word": "machine",
+            "probability": 0.2
+        },
+        {
+            "word1": "learning",
+            "word2": "machine",
+            "next_word": "learning",
+            "probability": 1.0
+        },
+        {
+            "word1": "am",
+            "word2": "learning",
+            "next_word": "natural",
+            "probability": 0.2
+        },
+        {
+            "word1": "learning",
+            "word2": "natural",
+            "next_word": "language",
+            "probability": 1.0
+        },
+        {
+            "word1": "natural",
+            "word2": "language",
+            "next_word": "processing",
+            "probability": 1.0
+        },
+        {
+            "word1": "am",
+            "word2": "learning",
+            "next_word": "python",
+            "probability": 0.2
+        },
+        {
+            "word1": "learning",
+            "word2": "python",
+            "next_word": "programming",
+            "probability": 1.0
+        },
+        {
+            "word1": "am",
+            "word2": "learning",
+            "next_word": "c",
+            "probability": 0.2
+        },
+        {
+            "word1": "learning",
+            "word2": "c",
+            "next_word": "programming",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "am",
+            "next_word": "working",
+            "probability": 0.08695652173913043
+        },
+        {
+            "word1": "am",
+            "word2": "working",
+            "next_word": "on",
+            "probability": 1.0
+        },
+        {
+            "word1": "working",
+            "word2": "on",
+            "next_word": "a",
+            "probability": 0.5
+        },
+        {
+            "word1": "on",
+            "word2": "a",
+            "next_word": "new",
+            "probability": 1.0
+        },
+        {
+            "word1": "a",
+            "word2": "new",
+            "next_word": "project",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "am",
+            "next_word": "developing",
+            "probability": 0.043478260869565216
+        },
+        {
+            "word1": "am",
+            "word2": "developing",
+            "next_word": "a",
+            "probability": 1.0
+        },
+        {
+            "word1": "developing",
+            "word2": "a",
+            "next_word": "predictive",
+            "probability": 1.0
+        },
+        {
+            "word1": "a",
+            "word2": "predictive",
+            "next_word": "keyboard",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "am",
+            "next_word": "writing",
+            "probability": 0.08695652173913043
+        },
+        {
+            "word1": "am",
+            "word2": "writing",
+            "next_word": "python",
+            "probability": 0.5
+        },
+        {
+            "word1": "writing",
+            "word2": "python",
+            "next_word": "code",
+            "probability": 1.0
+        },
+        {
+            "word1": "am",
+            "word2": "writing",
+            "next_word": "c",
+            "probability": 0.5
+        },
+        {
+            "word1": "writing",
+            "word2": "c",
+            "next_word": "code",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "am",
+            "next_word": "building",
+            "probability": 0.043478260869565216
+        },
+        {
+            "word1": "am",
+            "word2": "building",
+            "next_word": "a",
+            "probability": 1.0
+        },
+        {
+            "word1": "building",
+            "word2": "a",
+            "next_word": "software",
+            "probability": 1.0
+        },
+        {
+            "word1": "a",
+            "word2": "software",
+            "next_word": "application",
+            "probability": 0.5
+        },
+        {
+            "word1": "i",
+            "word2": "am",
+            "next_word": "interested",
+            "probability": 0.08695652173913043
+        },
+        {
+            "word1": "am",
+            "word2": "interested",
+            "next_word": "in",
+            "probability": 1.0
+        },
+        {
+            "word1": "interested",
+            "word2": "in",
+            "next_word": "artificial",
+            "probability": 0.5
+        },
+        {
+            "word1": "in",
+            "word2": "artificial",
+            "next_word": "intelligence",
+            "probability": 1.0
+        },
+        {
+            "word1": "interested",
+            "word2": "in",
+            "next_word": "data",
+            "probability": 0.5
+        },
+        {
+            "word1": "in",
+            "word2": "data",
+            "next_word": "science",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "am",
+            "next_word": "happy",
+            "probability": 0.043478260869565216
+        },
+        {
+            "word1": "am",
+            "word2": "happy",
+            "next_word": "to",
+            "probability": 1.0
+        },
+        {
+            "word1": "happy",
+            "word2": "to",
+            "next_word": "learn",
+            "probability": 1.0
+        },
+        {
+            "word1": "to",
+            "word2": "learn",
+            "next_word": "new",
+            "probability": 0.3333333333333333
+        },
+        {
+            "word1": "learn",
+            "word2": "new",
+            "next_word": "things",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "am",
+            "next_word": "ready",
+            "probability": 0.043478260869565216
+        },
+        {
+            "word1": "am",
+            "word2": "ready",
+            "next_word": "to",
+            "probability": 1.0
+        },
+        {
+            "word1": "ready",
+            "word2": "to",
+            "next_word": "start",
+            "probability": 1.0
+        },
+        {
+            "word1": "to",
+            "word2": "start",
+            "next_word": "working",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "want",
+            "next_word": "to",
+            "probability": 1.0
+        },
+        {
+            "word1": "want",
+            "word2": "to",
+            "next_word": "learn",
+            "probability": 0.2222222222222222
+        },
+        {
+            "word1": "to",
+            "word2": "learn",
+            "next_word": "python",
+            "probability": 0.3333333333333333
+        },
+        {
+            "word1": "to",
+            "word2": "learn",
+            "next_word": "c",
+            "probability": 0.3333333333333333
+        },
+        {
+            "word1": "want",
+            "word2": "to",
+            "next_word": "build",
+            "probability": 0.1111111111111111
+        },
+        {
+            "word1": "to",
+            "word2": "build",
+            "next_word": "a",
+            "probability": 1.0
+        },
+        {
+            "word1": "build",
+            "word2": "a",
+            "next_word": "predictive",
+            "probability": 1.0
+        },
+        {
+            "word1": "want",
+            "word2": "to",
+            "next_word": "improve",
+            "probability": 0.1111111111111111
+        },
+        {
+            "word1": "to",
+            "word2": "improve",
+            "next_word": "my",
+            "probability": 1.0
+        },
+        {
+            "word1": "improve",
+            "word2": "my",
+            "next_word": "programming",
+            "probability": 1.0
+        },
+        {
+            "word1": "my",
+            "word2": "programming",
+            "next_word": "skills",
+            "probability": 1.0
+        },
+        {
+            "word1": "want",
+            "word2": "to",
+            "next_word": "develop",
+            "probability": 0.1111111111111111
+        },
+        {
+            "word1": "to",
+            "word2": "develop",
+            "next_word": "machine",
+            "probability": 1.0
+        },
+        {
+            "word1": "develop",
+            "word2": "machine",
+            "next_word": "learning",
+            "probability": 1.0
+        },
+        {
+            "word1": "machine",
+            "word2": "learning",
+            "next_word": "models",
+            "probability": 0.3333333333333333
+        },
+        {
+            "word1": "want",
+            "word2": "to",
+            "next_word": "become",
+            "probability": 0.1111111111111111
+        },
+        {
+            "word1": "to",
+            "word2": "become",
+            "next_word": "a",
+            "probability": 1.0
+        },
+        {
+            "word1": "become",
+            "word2": "a",
+            "next_word": "software",
+            "probability": 1.0
+        },
+        {
+            "word1": "a",
+            "word2": "software",
+            "next_word": "engineer",
+            "probability": 0.5
+        },
+        {
+            "word1": "want",
+            "word2": "to",
+            "next_word": "understand",
+            "probability": 0.1111111111111111
+        },
+        {
+            "word1": "to",
+            "word2": "understand",
+            "next_word": "natural",
+            "probability": 1.0
+        },
+        {
+            "word1": "understand",
+            "word2": "natural",
+            "next_word": "language",
+            "probability": 1.0
+        },
+        {
+            "word1": "want",
+            "word2": "to",
+            "next_word": "create",
+            "probability": 0.1111111111111111
+        },
+        {
+            "word1": "to",
+            "word2": "create",
+            "next_word": "useful",
+            "probability": 1.0
+        },
+        {
+            "word1": "create",
+            "word2": "useful",
+            "next_word": "applications",
+            "probability": 1.0
+        },
+        {
+            "word1": "want",
+            "word2": "to",
+            "next_word": "practice",
+            "probability": 0.1111111111111111
+        },
+        {
+            "word1": "to",
+            "word2": "practice",
+            "next_word": "coding",
+            "probability": 1.0
+        },
+        {
+            "word1": "practice",
+            "word2": "coding",
+            "next_word": "every",
+            "probability": 1.0
+        },
+        {
+            "word1": "coding",
+            "word2": "every",
+            "next_word": "day",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "like",
+            "next_word": "learning",
+            "probability": 0.125
+        },
+        {
+            "word1": "like",
+            "word2": "learning",
+            "next_word": "new",
+            "probability": 1.0
+        },
+        {
+            "word1": "learning",
+            "word2": "new",
+            "next_word": "technologies",
+            "probability": 0.5
+        },
+        {
+            "word1": "i",
+            "word2": "like",
+            "next_word": "building",
+            "probability": 0.125
+        },
+        {
+            "word1": "like",
+            "word2": "building",
+            "next_word": "new",
+            "probability": 1.0
+        },
+        {
+            "word1": "building",
+            "word2": "new",
+            "next_word": "projects",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "like",
+            "next_word": "programming",
+            "probability": 0.25
+        },
+        {
+            "word1": "like",
+            "word2": "programming",
+            "next_word": "in",
+            "probability": 1.0
+        },
+        {
+            "word1": "programming",
+            "word2": "in",
+            "next_word": "python",
+            "probability": 0.5
+        },
+        {
+            "word1": "programming",
+            "word2": "in",
+            "next_word": "c",
+            "probability": 0.5
+        },
+        {
+            "word1": "i",
+            "word2": "like",
+            "next_word": "reading",
+            "probability": 0.125
+        },
+        {
+            "word1": "like",
+            "word2": "reading",
+            "next_word": "technical",
+            "probability": 1.0
+        },
+        {
+            "word1": "reading",
+            "word2": "technical",
+            "next_word": "books",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "like",
+            "next_word": "solving",
+            "probability": 0.125
+        },
+        {
+            "word1": "like",
+            "word2": "solving",
+            "next_word": "programming",
+            "probability": 1.0
+        },
+        {
+            "word1": "solving",
+            "word2": "programming",
+            "next_word": "problems",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "like",
+            "next_word": "working",
+            "probability": 0.125
+        },
+        {
+            "word1": "like",
+            "word2": "working",
+            "next_word": "with",
+            "probability": 1.0
+        },
+        {
+            "word1": "working",
+            "word2": "with",
+            "next_word": "data",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "like",
+            "next_word": "developing",
+            "probability": 0.125
+        },
+        {
+            "word1": "like",
+            "word2": "developing",
+            "next_word": "applications",
+            "probability": 1.0
+        },
+        {
+            "word1": "how",
+            "word2": "are",
+            "next_word": "you",
+            "probability": 1.0
+        },
+        {
+            "word1": "are",
+            "word2": "you",
+            "next_word": "today",
+            "probability": 0.16666666666666666
+        },
+        {
+            "word1": "are",
+            "word2": "you",
+            "next_word": "doing",
+            "probability": 0.3333333333333333
+        },
+        {
+            "word1": "how",
+            "word2": "is",
+            "next_word": "your",
+            "probability": 1.0
+        },
+        {
+            "word1": "is",
+            "word2": "your",
+            "next_word": "project",
+            "probability": 0.3333333333333333
+        },
+        {
+            "word1": "your",
+            "word2": "project",
+            "next_word": "going",
+            "probability": 1.0
+        },
+        {
+            "word1": "what",
+            "word2": "are",
+            "next_word": "you",
+            "probability": 1.0
+        },
+        {
+            "word1": "you",
+            "word2": "doing",
+            "next_word": "today",
+            "probability": 1.0
+        },
+        {
+            "word1": "what",
+            "word2": "is",
+            "next_word": "your",
+            "probability": 1.0
+        },
+        {
+            "word1": "is",
+            "word2": "your",
+            "next_word": "name",
+            "probability": 0.3333333333333333
+        },
+        {
+            "word1": "is",
+            "word2": "your",
+            "next_word": "favorite",
+            "probability": 0.3333333333333333
+        },
+        {
+            "word1": "your",
+            "word2": "favorite",
+            "next_word": "programming",
+            "probability": 1.0
+        },
+        {
+            "word1": "favorite",
+            "word2": "programming",
+            "next_word": "language",
+            "probability": 1.0
+        },
+        {
+            "word1": "are",
+            "word2": "you",
+            "next_word": "learning",
+            "probability": 0.16666666666666666
+        },
+        {
+            "word1": "you",
+            "word2": "learning",
+            "next_word": "now",
+            "probability": 1.0
+        },
+        {
+            "word1": "where",
+            "word2": "are",
+            "next_word": "you",
+            "probability": 1.0
+        },
+        {
+            "word1": "are",
+            "word2": "you",
+            "next_word": "going",
+            "probability": 0.16666666666666666
+        },
+        {
+            "word1": "you",
+            "word2": "going",
+            "next_word": "today",
+            "probability": 1.0
+        },
+        {
+            "word1": "when",
+            "word2": "are",
+            "next_word": "you",
+            "probability": 1.0
+        },
+        {
+            "word1": "are",
+            "word2": "you",
+            "next_word": "coming",
+            "probability": 0.16666666666666666
+        },
+        {
+            "word1": "you",
+            "word2": "coming",
+            "next_word": "home",
+            "probability": 1.0
+        },
+        {
+            "word1": "can",
+            "word2": "you",
+            "next_word": "help",
+            "probability": 0.25
+        },
+        {
+            "word1": "you",
+            "word2": "help",
+            "next_word": "me",
+            "probability": 1.0
+        },
+        {
+            "word1": "help",
+            "word2": "me",
+            "next_word": "with",
+            "probability": 0.5
+        },
+        {
+            "word1": "me",
+            "word2": "with",
+            "next_word": "this",
+            "probability": 1.0
+        },
+        {
+            "word1": "with",
+            "word2": "this",
+            "next_word": "project",
+            "probability": 1.0
+        },
+        {
+            "word1": "can",
+            "word2": "you",
+            "next_word": "explain",
+            "probability": 0.25
+        },
+        {
+            "word1": "you",
+            "word2": "explain",
+            "next_word": "this",
+            "probability": 1.0
+        },
+        {
+            "word1": "explain",
+            "word2": "this",
+            "next_word": "concept",
+            "probability": 1.0
+        },
+        {
+            "word1": "can",
+            "word2": "you",
+            "next_word": "write",
+            "probability": 0.25
+        },
+        {
+            "word1": "you",
+            "word2": "write",
+            "next_word": "a",
+            "probability": 1.0
+        },
+        {
+            "word1": "write",
+            "word2": "a",
+            "next_word": "python",
+            "probability": 1.0
+        },
+        {
+            "word1": "a",
+            "word2": "python",
+            "next_word": "program",
+            "probability": 1.0
+        },
+        {
+            "word1": "can",
+            "word2": "you",
+            "next_word": "open",
+            "probability": 0.25
+        },
+        {
+            "word1": "you",
+            "word2": "open",
+            "next_word": "the",
+            "probability": 1.0
+        },
+        {
+            "word1": "open",
+            "word2": "the",
+            "next_word": "application",
+            "probability": 1.0
+        },
+        {
+            "word1": "please",
+            "word2": "help",
+            "next_word": "me",
+            "probability": 1.0
+        },
+        {
+            "word1": "help",
+            "word2": "me",
+            "next_word": "understand",
+            "probability": 0.5
+        },
+        {
+            "word1": "me",
+            "word2": "understand",
+            "next_word": "this",
+            "probability": 1.0
+        },
+        {
+            "word1": "please",
+            "word2": "send",
+            "next_word": "me",
+            "probability": 1.0
+        },
+        {
+            "word1": "send",
+            "word2": "me",
+            "next_word": "the",
+            "probability": 1.0
+        },
+        {
+            "word1": "me",
+            "word2": "the",
+            "next_word": "details",
+            "probability": 1.0
+        },
+        {
+            "word1": "please",
+            "word2": "check",
+            "next_word": "the",
+            "probability": 1.0
+        },
+        {
+            "word1": "check",
+            "word2": "the",
+            "next_word": "output",
+            "probability": 1.0
+        },
+        {
+            "word1": "please",
+            "word2": "explain",
+            "next_word": "the",
+            "probability": 1.0
+        },
+        {
+            "word1": "explain",
+            "word2": "the",
+            "next_word": "code",
+            "probability": 1.0
+        },
+        {
+            "word1": "the",
+            "word2": "weather",
+            "next_word": "is",
+            "probability": 1.0
+        },
+        {
+            "word1": "weather",
+            "word2": "is",
+            "next_word": "very",
+            "probability": 1.0
+        },
+        {
+            "word1": "is",
+            "word2": "very",
+            "next_word": "nice",
+            "probability": 0.5
+        },
+        {
+            "word1": "very",
+            "word2": "nice",
+            "next_word": "today",
+            "probability": 1.0
+        },
+        {
+            "word1": "is",
+            "word2": "very",
+            "next_word": "cold",
+            "probability": 0.5
+        },
+        {
+            "word1": "very",
+            "word2": "cold",
+            "next_word": "today",
+            "probability": 1.0
+        },
+        {
+            "word1": "the",
+            "word2": "computer",
+            "next_word": "is",
+            "probability": 1.0
+        },
+        {
+            "word1": "computer",
+            "word2": "is",
+            "next_word": "working",
+            "probability": 1.0
+        },
+        {
+            "word1": "is",
+            "word2": "working",
+            "next_word": "properly",
+            "probability": 1.0
+        },
+        {
+            "word1": "the",
+            "word2": "application",
+            "next_word": "is",
+            "probability": 1.0
+        },
+        {
+            "word1": "application",
+            "word2": "is",
+            "next_word": "running",
+            "probability": 1.0
+        },
+        {
+            "word1": "is",
+            "word2": "running",
+            "next_word": "successfully",
+            "probability": 1.0
+        },
+        {
+            "word1": "the",
+            "word2": "program",
+            "next_word": "is",
+            "probability": 1.0
+        },
+        {
+            "word1": "program",
+            "word2": "is",
+            "next_word": "producing",
+            "probability": 1.0
+        },
+        {
+            "word1": "is",
+            "word2": "producing",
+            "next_word": "correct",
+            "probability": 1.0
+        },
+        {
+            "word1": "producing",
+            "word2": "correct",
+            "next_word": "output",
+            "probability": 1.0
+        },
+        {
+            "word1": "the",
+            "word2": "model",
+            "next_word": "is",
+            "probability": 0.5
+        },
+        {
+            "word1": "model",
+            "word2": "is",
+            "next_word": "learning",
+            "probability": 1.0
+        },
+        {
+            "word1": "is",
+            "word2": "learning",
+            "next_word": "from",
+            "probability": 1.0
+        },
+        {
+            "word1": "learning",
+            "word2": "from",
+            "next_word": "data",
+            "probability": 1.0
+        },
+        {
+            "word1": "the",
+            "word2": "model",
+            "next_word": "can",
+            "probability": 0.5
+        },
+        {
+            "word1": "model",
+            "word2": "can",
+            "next_word": "predict",
+            "probability": 1.0
+        },
+        {
+            "word1": "can",
+            "word2": "predict",
+            "next_word": "the",
+            "probability": 1.0
+        },
+        {
+            "word1": "predict",
+            "word2": "the",
+            "next_word": "next",
+            "probability": 1.0
+        },
+        {
+            "word1": "the",
+            "word2": "next",
+            "next_word": "word",
+            "probability": 1.0
+        },
+        {
+            "word1": "the",
+            "word2": "system",
+            "next_word": "uses",
+            "probability": 0.5
+        },
+        {
+            "word1": "system",
+            "word2": "uses",
+            "next_word": "natural",
+            "probability": 1.0
+        },
+        {
+            "word1": "uses",
+            "word2": "natural",
+            "next_word": "language",
+            "probability": 1.0
+        },
+        {
+            "word1": "the",
+            "word2": "system",
+            "next_word": "is",
+            "probability": 0.5
+        },
+        {
+            "word1": "system",
+            "word2": "is",
+            "next_word": "designed",
+            "probability": 1.0
+        },
+        {
+            "word1": "is",
+            "word2": "designed",
+            "next_word": "for",
+            "probability": 1.0
+        },
+        {
+            "word1": "designed",
+            "word2": "for",
+            "next_word": "users",
+            "probability": 1.0
+        },
+        {
+            "word1": "python",
+            "word2": "is",
+            "next_word": "a",
+            "probability": 0.25
+        },
+        {
+            "word1": "is",
+            "word2": "a",
+            "next_word": "programming",
+            "probability": 0.3333333333333333
+        },
+        {
+            "word1": "a",
+            "word2": "programming",
+            "next_word": "language",
+            "probability": 1.0
+        },
+        {
+            "word1": "python",
+            "word2": "is",
+            "next_word": "useful",
+            "probability": 0.25
+        },
+        {
+            "word1": "is",
+            "word2": "useful",
+            "next_word": "for",
+            "probability": 1.0
+        },
+        {
+            "word1": "useful",
+            "word2": "for",
+            "next_word": "machine",
+            "probability": 1.0
+        },
+        {
+            "word1": "for",
+            "word2": "machine",
+            "next_word": "learning",
+            "probability": 1.0
+        },
+        {
+            "word1": "python",
+            "word2": "is",
+            "next_word": "easy",
+            "probability": 0.25
+        },
+        {
+            "word1": "is",
+            "word2": "easy",
+            "next_word": "to",
+            "probability": 1.0
+        },
+        {
+            "word1": "easy",
+            "word2": "to",
+            "next_word": "learn",
+            "probability": 1.0
+        },
+        {
+            "word1": "python",
+            "word2": "is",
+            "next_word": "widely",
+            "probability": 0.25
+        },
+        {
+            "word1": "is",
+            "word2": "widely",
+            "next_word": "used",
+            "probability": 1.0
+        },
+        {
+            "word1": "widely",
+            "word2": "used",
+            "next_word": "in",
+            "probability": 1.0
+        },
+        {
+            "word1": "used",
+            "word2": "in",
+            "next_word": "data",
+            "probability": 1.0
+        },
+        {
+            "word1": "python",
+            "word2": "supports",
+            "next_word": "artificial",
+            "probability": 1.0
+        },
+        {
+            "word1": "supports",
+            "word2": "artificial",
+            "next_word": "intelligence",
+            "probability": 1.0
+        },
+        {
+            "word1": "c",
+            "word2": "is",
+            "next_word": "a",
+            "probability": 0.5
+        },
+        {
+            "word1": "is",
+            "word2": "a",
+            "next_word": "powerful",
+            "probability": 0.3333333333333333
+        },
+        {
+            "word1": "a",
+            "word2": "powerful",
+            "next_word": "programming",
+            "probability": 1.0
+        },
+        {
+            "word1": "powerful",
+            "word2": "programming",
+            "next_word": "language",
+            "probability": 1.0
+        },
+        {
+            "word1": "c",
+            "word2": "is",
+            "next_word": "used",
+            "probability": 0.5
+        },
+        {
+            "word1": "is",
+            "word2": "used",
+            "next_word": "for",
+            "probability": 1.0
+        },
+        {
+            "word1": "used",
+            "word2": "for",
+            "next_word": "software",
+            "probability": 1.0
+        },
+        {
+            "word1": "for",
+            "word2": "software",
+            "next_word": "development",
+            "probability": 1.0
+        },
+        {
+            "word1": "c",
+            "word2": "provides",
+            "next_word": "high",
+            "probability": 1.0
+        },
+        {
+            "word1": "provides",
+            "word2": "high",
+            "next_word": "performance",
+            "probability": 1.0
+        },
+        {
+            "word1": "machine",
+            "word2": "learning",
+            "next_word": "is",
+            "probability": 0.6666666666666666
+        },
+        {
+            "word1": "learning",
+            "word2": "is",
+            "next_word": "interesting",
+            "probability": 0.5
+        },
+        {
+            "word1": "learning",
+            "word2": "is",
+            "next_word": "a",
+            "probability": 0.5
+        },
+        {
+            "word1": "is",
+            "word2": "a",
+            "next_word": "part",
+            "probability": 0.3333333333333333
+        },
+        {
+            "word1": "a",
+            "word2": "part",
+            "next_word": "of",
+            "probability": 1.0
+        },
+        {
+            "word1": "part",
+            "word2": "of",
+            "next_word": "artificial",
+            "probability": 1.0
+        },
+        {
+            "word1": "of",
+            "word2": "artificial",
+            "next_word": "intelligence",
+            "probability": 1.0
+        },
+        {
+            "word1": "language",
+            "word2": "processing",
+            "next_word": "is",
+            "probability": 0.5
+        },
+        {
+            "word1": "processing",
+            "word2": "is",
+            "next_word": "interesting",
+            "probability": 1.0
+        },
+        {
+            "word1": "language",
+            "word2": "processing",
+            "next_word": "helps",
+            "probability": 0.5
+        },
+        {
+            "word1": "processing",
+            "word2": "helps",
+            "next_word": "computers",
+            "probability": 1.0
+        },
+        {
+            "word1": "helps",
+            "word2": "computers",
+            "next_word": "understand",
+            "probability": 1.0
+        },
+        {
+            "word1": "computers",
+            "word2": "understand",
+            "next_word": "text",
+            "probability": 1.0
+        },
+        {
+            "word1": "data",
+            "word2": "science",
+            "next_word": "is",
+            "probability": 1.0
+        },
+        {
+            "word1": "science",
+            "word2": "is",
+            "next_word": "an",
+            "probability": 1.0
+        },
+        {
+            "word1": "is",
+            "word2": "an",
+            "next_word": "exciting",
+            "probability": 1.0
+        },
+        {
+            "word1": "an",
+            "word2": "exciting",
+            "next_word": "field",
+            "probability": 1.0
+        },
+        {
+            "word1": "artificial",
+            "word2": "intelligence",
+            "next_word": "is",
+            "probability": 1.0
+        },
+        {
+            "word1": "intelligence",
+            "word2": "is",
+            "next_word": "changing",
+            "probability": 1.0
+        },
+        {
+            "word1": "is",
+            "word2": "changing",
+            "next_word": "the",
+            "probability": 1.0
+        },
+        {
+            "word1": "changing",
+            "word2": "the",
+            "next_word": "world",
+            "probability": 1.0
+        },
+        {
+            "word1": "software",
+            "word2": "development",
+            "next_word": "requires",
+            "probability": 1.0
+        },
+        {
+            "word1": "development",
+            "word2": "requires",
+            "next_word": "problem",
+            "probability": 1.0
+        },
+        {
+            "word1": "requires",
+            "word2": "problem",
+            "next_word": "solving",
+            "probability": 1.0
+        },
+        {
+            "word1": "programming",
+            "word2": "improves",
+            "next_word": "logical",
+            "probability": 1.0
+        },
+        {
+            "word1": "improves",
+            "word2": "logical",
+            "next_word": "thinking",
+            "probability": 1.0
+        },
+        {
+            "word1": "learning",
+            "word2": "new",
+            "next_word": "skills",
+            "probability": 0.5
+        },
+        {
+            "word1": "new",
+            "word2": "skills",
+            "next_word": "takes",
+            "probability": 1.0
+        },
+        {
+            "word1": "skills",
+            "word2": "takes",
+            "next_word": "time",
+            "probability": 1.0
+        },
+        {
+            "word1": "practice",
+            "word2": "makes",
+            "next_word": "programming",
+            "probability": 1.0
+        },
+        {
+            "word1": "makes",
+            "word2": "programming",
+            "next_word": "easier",
+            "probability": 1.0
+        },
+        {
+            "word1": "today",
+            "word2": "i",
+            "next_word": "am",
+            "probability": 1.0
+        },
+        {
+            "word1": "am",
+            "word2": "learning",
+            "next_word": "something",
+            "probability": 0.2
+        },
+        {
+            "word1": "learning",
+            "word2": "something",
+            "next_word": "new",
+            "probability": 1.0
+        },
+        {
+            "word1": "working",
+            "word2": "on",
+            "next_word": "my",
+            "probability": 0.5
+        },
+        {
+            "word1": "on",
+            "word2": "my",
+            "next_word": "project",
+            "probability": 1.0
+        },
+        {
+            "word1": "tomorrow",
+            "word2": "i",
+            "next_word": "will",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "will",
+            "next_word": "continue",
+            "probability": 0.16666666666666666
+        },
+        {
+            "word1": "will",
+            "word2": "continue",
+            "next_word": "learning",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "will",
+            "next_word": "write",
+            "probability": 0.16666666666666666
+        },
+        {
+            "word1": "will",
+            "word2": "write",
+            "next_word": "more",
+            "probability": 1.0
+        },
+        {
+            "word1": "write",
+            "word2": "more",
+            "next_word": "code",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "will",
+            "next_word": "complete",
+            "probability": 0.16666666666666666
+        },
+        {
+            "word1": "will",
+            "word2": "complete",
+            "next_word": "this",
+            "probability": 1.0
+        },
+        {
+            "word1": "complete",
+            "word2": "this",
+            "next_word": "project",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "will",
+            "next_word": "test",
+            "probability": 0.16666666666666666
+        },
+        {
+            "word1": "will",
+            "word2": "test",
+            "next_word": "the",
+            "probability": 1.0
+        },
+        {
+            "word1": "test",
+            "word2": "the",
+            "next_word": "application",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "will",
+            "next_word": "improve",
+            "probability": 0.16666666666666666
+        },
+        {
+            "word1": "will",
+            "word2": "improve",
+            "next_word": "the",
+            "probability": 1.0
+        },
+        {
+            "word1": "improve",
+            "word2": "the",
+            "next_word": "model",
+            "probability": 1.0
+        },
+        {
+            "word1": "i",
+            "word2": "will",
+            "next_word": "learn",
+            "probability": 0.16666666666666666
+        },
+        {
+            "word1": "will",
+            "word2": "learn",
+            "next_word": "something",
+            "probability": 1.0
+        },
+        {
+            "word1": "learn",
+            "word2": "something",
+            "next_word": "useful",
+            "probability": 1.0
+        },
+        {
+            "word1": "thank",
+            "word2": "you",
+            "next_word": "for",
+            "probability": 0.5
+        },
+        {
+            "word1": "you",
+            "word2": "for",
+            "next_word": "your",
+            "probability": 1.0
+        },
+        {
+            "word1": "for",
+            "word2": "your",
+            "next_word": "help",
+            "probability": 1.0
+        },
+        {
+            "word1": "thank",
+            "word2": "you",
+            "next_word": "very",
+            "probability": 0.5
+        },
+        {
+            "word1": "you",
+            "word2": "very",
+            "next_word": "much",
+            "probability": 1.0
+        },
+        {
+            "word1": "good",
+            "word2": "morning",
+            "next_word": "everyone",
+            "probability": 1.0
+        },
+        {
+            "word1": "good",
+            "word2": "afternoon",
+            "next_word": "everyone",
+            "probability": 1.0
+        },
+        {
+            "word1": "good",
+            "word2": "evening",
+            "next_word": "everyone",
+            "probability": 1.0
+        },
+        {
+            "word1": "have",
+            "word2": "a",
+            "next_word": "nice",
+            "probability": 1.0
+        },
+        {
+            "word1": "a",
+            "word2": "nice",
+            "next_word": "day",
+            "probability": 1.0
+        },
+        {
+            "word1": "see",
+            "word2": "you",
+            "next_word": "tomorrow",
+            "probability": 1.0
+        },
+        {
+            "word1": "krishna",
+            "word2": "priya",
+            "next_word": "babu",
+            "probability": 1.0
+        }
+    ]
+}

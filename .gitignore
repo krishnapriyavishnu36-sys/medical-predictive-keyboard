@@ -1,0 +1,38 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE settings
+.idea/
+
+# Build files
+build/
+dist/
+*.spec
+
+# Test and coverage cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# C++ compiled files
+*.exe
+*.obj
+*.o
+
+# Temporary files
+*.second

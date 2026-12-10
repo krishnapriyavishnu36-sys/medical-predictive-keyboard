@@ -1,0 +1,547 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 5px;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 110px;
+            padding: 12px;
+            box-sizing: border-box;
+            font-size: 17px;
+            border: 1px solid #cccccc;
+            border-radius: 8px;
+            resize: vertical;
+            outline: none;
+        }
+
+        textarea:focus {
+            border-color: #4a90e2;
+        }
+
+        #suggestions {
+            display: flex;
+            width: 100%;
+            margin-top: 8px;
+            gap: 6px;
+        }
+
+        .suggestion {
+            flex: 1;
+            min-width: 0;
+            padding: 10px 5px;
+            border: none;
+            border-radius: 7px;
+            background: #e8edf5;
+            color: #202124;
+            font-size: 16px;
+            cursor: pointer;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .suggestion:hover {
+            background: #d2e3fc;
+        }
+
+        /* Currently selected suggestion */
+        .suggestion.selected {
+            background: #2878d0;
+            color: white;
+            outline: 2px solid #164f91;
+            outline-offset: -2px;
+        }
+    </style>
+</head>
+
+<body>
+
+<textarea
+    id="keyboard"
+    placeholder="Start typing here..."
+    autofocus
+></textarea>
+
+<div id="suggestions"></div>
+
+<script>
+
+    const keyboard = document.getElementById("keyboard");
+    const suggestionsBox = document.getElementById("suggestions");
+
+    let eventCounter = 0;
+
+    // Current suggestion selection
+    let selectedIndex = -1;
+
+    // Store the currently displayed suggestions
+    let currentSuggestions = [];
+
+
+    // --------------------------------
+    // 1. Known proper nouns
+    // --------------------------------
+
+    const properNouns = new Set([
+        "john", "jane", "smith", "lennon",
+        "krishna", "krishnan",
+        "paris", "france", "india", "america",
+        "london", "new", "york", "kerala",
+        "wayanad", "mepadi",
+        "microsoft", "google", "apple",
+        "english", "spanish", "french",
+        "hindi", "malayalam",
+        "islam", "christianity", "hinduism",
+        "monday", "tuesday", "wednesday",
+        "thursday", "friday", "saturday",
+        "sunday",
+        "january", "february", "march",
+        "april", "may", "june", "july",
+        "august", "september", "october",
+        "november", "december"
+    ]);
+
+    const titles = new Set([
+        "dr", "mr", "mrs", "ms", "prof"
+    ]);
+
+
+    // --------------------------------
+    // 2. Check sentence beginnings
+    // --------------------------------
+
+    function isSentenceStart(prefix) {
+
+        const previous = prefix.trimEnd();
+
+        if (previous === "") {
+            return true;
+        }
+
+        if (/[!?]$/.test(previous)) {
+            return true;
+        }
+
+        if (previous.endsWith(".")) {
+
+            if (/\b(?:dr|mr|mrs|ms|prof)\.$/i.test(previous)) {
+                return false;
+            }
+
+            return true;
+        }
+
+        return false;
+    }
+
+
+    // --------------------------------
+    // 3. Capitalize input text
+    // --------------------------------
+
+    function capitalizeText(text) {
+
+        return text.replace(
+            /[a-z]+(?:'[a-z]+)?/gi,
+            function(word, position) {
+
+                const lowerWord = word.toLowerCase();
+                const prefix = text.substring(0, position);
+
+                if (isSentenceStart(prefix)) {
+                    return word.charAt(0).toUpperCase()
+                        + word.slice(1);
+                }
+
+                if (lowerWord === "i") {
+                    return "I";
+                }
+
+                if (properNouns.has(lowerWord)) {
+                    return word.charAt(0).toUpperCase()
+                        + word.slice(1);
+                }
+
+                if (titles.has(lowerWord)) {
+                    return word.charAt(0).toUpperCase()
+                        + word.slice(1);
+                }
+
+                return word;
+            }
+        );
+    }
+
+
+    // --------------------------------
+    // 4. Capitalize suggestions
+    // --------------------------------
+
+    function formatSuggestion(word, text) {
+
+        const lowerWord = word.toLowerCase();
+
+        if (lowerWord === "i") {
+            return "I";
+        }
+
+        if (
+            isSentenceStart(text) ||
+            properNouns.has(lowerWord)
+        ) {
+            return word.charAt(0).toUpperCase()
+                + word.slice(1);
+        }
+
+        return word;
+    }
+
+
+    // --------------------------------
+    // 5. Connect to Streamlit
+    // --------------------------------
+
+    window.parent.postMessage({
+        isStreamlitMessage: true,
+        type: "streamlit:componentReady",
+        apiVersion: 1
+    }, "*");
+
+    window.parent.postMessage({
+        isStreamlitMessage: true,
+        type: "streamlit:setFrameHeight",
+        height: 190
+    }, "*");
+
+
+    function sendToPython(eventType) {
+
+        eventCounter++;
+
+        window.parent.postMessage({
+            isStreamlitMessage: true,
+            type: "streamlit:setComponentValue",
+            value: {
+                event_id: eventCounter,
+                event_type: eventType,
+                text: keyboard.value
+            }
+        }, "*");
+    }
+
+
+    // --------------------------------
+    // 6. Clear suggestion selection
+    // --------------------------------
+
+    function clearSelection() {
+
+        selectedIndex = -1;
+
+        const buttons = suggestionsBox.querySelectorAll(
+            ".suggestion"
+        );
+
+        buttons.forEach(function(button) {
+            button.classList.remove("selected");
+        });
+    }
+
+
+    // --------------------------------
+    // 7. Select a suggestion
+    // --------------------------------
+
+    function selectSuggestion(index) {
+
+        if (
+            index < 0 ||
+            index >= currentSuggestions.length
+        ) {
+            return;
+        }
+
+        selectedIndex = index;
+
+        const buttons = suggestionsBox.querySelectorAll(
+            ".suggestion"
+        );
+
+        buttons.forEach(function(button, i) {
+
+            button.classList.toggle(
+                "selected",
+                i === selectedIndex
+            );
+        });
+    }
+
+
+    // --------------------------------
+    // 8. Insert selected suggestion
+    // --------------------------------
+
+    function insertSuggestion(index) {
+
+        if (
+            index < 0 ||
+            index >= currentSuggestions.length
+        ) {
+            return;
+        }
+
+        const item = currentSuggestions[index];
+
+        const text = keyboard.value;
+
+        const displayedWord = formatSuggestion(
+            item.word,
+            text
+        );
+
+        let updatedText;
+
+        if (item.mode === "completion") {
+
+            const lastSpace = text.lastIndexOf(" ");
+
+            updatedText =
+                text.substring(0, lastSpace + 1)
+                + displayedWord + " ";
+
+        } else {
+
+            updatedText =
+                text.trimEnd() + " "
+                + displayedWord + " ";
+        }
+
+        keyboard.value = capitalizeText(updatedText);
+
+        clearSelection();
+
+        keyboard.focus();
+
+        // Put cursor at the end of the inserted text
+        keyboard.setSelectionRange(
+            keyboard.value.length,
+            keyboard.value.length
+        );
+
+        sendToPython("suggestion_selected");
+    }
+
+
+    // --------------------------------
+    // 9. Display suggestions
+    // --------------------------------
+
+    function displaySuggestions(suggestions) {
+
+        clearSelection();
+
+        suggestionsBox.innerHTML = "";
+
+        currentSuggestions = suggestions || [];
+
+        currentSuggestions.forEach(function(item, index) {
+
+            const button = document.createElement("button");
+
+            button.className = "suggestion";
+            button.type = "button";
+
+            const displayedWord = formatSuggestion(
+                item.word,
+                keyboard.value
+            );
+
+            button.textContent = displayedWord;
+
+            button.addEventListener("click", function() {
+                insertSuggestion(index);
+            });
+
+            suggestionsBox.appendChild(button);
+        });
+    }
+
+
+    // --------------------------------
+    // 10. Detect typing and deletion
+    // --------------------------------
+
+    keyboard.addEventListener("input", function() {
+
+        clearSelection();
+
+        const cursorPosition = keyboard.selectionStart;
+
+        const originalText = keyboard.value;
+
+        const updatedText = capitalizeText(originalText);
+
+        if (updatedText !== originalText) {
+
+            const updatedBeforeCursor = capitalizeText(
+                originalText.substring(0, cursorPosition)
+            );
+
+            keyboard.value = updatedText;
+
+            keyboard.setSelectionRange(
+                updatedBeforeCursor.length,
+                updatedBeforeCursor.length
+            );
+        }
+
+        sendToPython("typing");
+    });
+
+
+    // --------------------------------
+    // 11. Arrow-key navigation
+    // --------------------------------
+
+    keyboard.addEventListener("keydown", function(event) {
+
+        // DOWN ARROW: Select first suggestion
+        if (event.key === "ArrowDown") {
+
+            if (currentSuggestions.length > 0) {
+
+                event.preventDefault();
+
+                if (selectedIndex === -1) {
+                    selectSuggestion(0);
+                }
+            }
+
+            return;
+        }
+
+
+        // RIGHT ARROW: Move to next suggestion
+        if (event.key === "ArrowRight") {
+
+            if (selectedIndex !== -1) {
+
+                event.preventDefault();
+
+                if (
+                    selectedIndex < currentSuggestions.length - 1
+                ) {
+                    selectSuggestion(selectedIndex + 1);
+                } else {
+
+                    // After the last suggestion,
+                    // return to the input field.
+                    clearSelection();
+
+                    keyboard.focus();
+                }
+            }
+
+            return;
+        }
+
+
+        // LEFT ARROW: Move to previous suggestion
+        if (event.key === "ArrowLeft") {
+
+            if (selectedIndex !== -1) {
+
+                event.preventDefault();
+
+                if (selectedIndex > 0) {
+                    selectSuggestion(selectedIndex - 1);
+                } else {
+
+                    // Return to normal input navigation.
+                    clearSelection();
+
+                    keyboard.focus();
+                }
+            }
+
+            return;
+        }
+
+
+        // ENTER: Insert selected suggestion
+        if (event.key === "Enter") {
+
+            event.preventDefault();
+
+            if (selectedIndex !== -1) {
+
+                insertSuggestion(selectedIndex);
+
+            } else if (event.altKey) {
+
+                sendToPython("alt_enter");
+
+            } else {
+
+                sendToPython("enter");
+            }
+
+            return;
+        }
+
+
+        // ESCAPE: Cancel suggestion selection
+        if (event.key === "Escape") {
+
+            if (selectedIndex !== -1) {
+
+                event.preventDefault();
+
+                clearSelection();
+
+                keyboard.focus();
+            }
+        }
+
+    });
+
+
+    // --------------------------------
+    // 12. Receive suggestions from Python
+    // --------------------------------
+
+    window.addEventListener("message", function(event) {
+
+        const message = event.data;
+
+        if (
+            message &&
+            message.type === "streamlit:render"
+        ) {
+
+            const args = message.args || {};
+
+            if (
+                typeof args.text === "string" &&
+                args.text !== keyboard.value
+            ) {
+                keyboard.value = args.text;
+            }
+
+            displaySuggestions(args.suggestions || []);
+        }
+    });
+
+</script>
+
+</body>
+</html>
