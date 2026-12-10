@@ -1,36 +1,106 @@
 # Medical Predictive Keyboard
 
-An NLP-powered medical predictive keyboard built using Python, N-gram language models, and PySide6.
+**An NLP-powered predictive text keyboard designed to assist medical professionals with faster and more efficient clinical text entry.**
 
-## Overview
+## Project Overview
 
-The Medical Predictive Keyboard is a floating desktop application designed to assist healthcare professionals with entering medical terms, abbreviations, and annotation phrases.
+The Medical Predictive Keyboard is a desktop-based intelligent text prediction system developed using Natural Language Processing (NLP), N-gram language models, Python, and C++.
 
-It combines traditional N-gram language modeling with department-specific medical vocabulary to provide relevant text suggestions while typing.
+The project aims to simplify medical text entry by suggesting relevant words, medical terminology, and phrases while a user types.
 
-The project is intended as a text-entry assistance tool, not a medical diagnostic system.
+It is designed as a foundation for a floating keyboard that can support clinical documentation and medical image annotation workflows involving ultrasound, X-ray, CT, and MRI.
 
-## Features
+**Important:** This project provides text-entry assistance. It does not interpret medical images, diagnose diseases, or replace clinical decision-making.
 
-- **N-gram prediction:** Uses unigram, bigram, and trigram language models to predict words.
-- **Medical vocabulary:** Includes department-specific medical terms and abbreviations.
-- **Smart phrase suggestions:** Suggests relevant medical annotation phrases.
-- **Department selection:** Supports Ultrasound, X-ray, CT Scan, and MRI.
-- **Floating desktop interface:** Built using PySide6.
-- **Interactive suggestions:** Select suggestions using buttons or keyboard navigation.
-- **Spell correction:** Helps correct typing errors.
-- **Automatic capitalization:** Applies capitalization rules to entered text.
-- **Learning from input:** Supports saving newly entered text to the dataset.
+## Key Features
+
+- **N-gram prediction:** Uses unigram, bigram, and trigram models to predict upcoming words.
+- **Medical terminology suggestions:** Provides medical terms based on the selected department.
+- **Smart phrase suggestions:** Suggests commonly used medical phrases.
+- **Department-based vocabulary:** Supports multiple hospital departments and imaging specialties.
+- **Spell correction:** Helps correct misspelled words.
+- **Automatic capitalization:** Supports sentence capitalization and proper-name capitalization.
+- **Interactive suggestions:** Allows users to select and insert suggestions using clickable buttons.
+- **Keyboard navigation:** Supports keyboard-based suggestion selection and insertion.
+- **Floating desktop interface:** Built using PySide6 for a desktop keyboard experience.
+- **Learning from entered text:** Supports saving newly entered words and text into the dataset.
 
 ## Technologies Used
 
-- Python 3.11
-- C++
-- PySide6
-- Natural Language Processing (NLP)
-- N-gram Language Models
-- spaCy
-- JSON
+| Technology | Purpose |
+|---|---|
+| Python | Main application and NLP processing |
+| C++ | N-gram prediction implementation |
+| PySide6 | Desktop graphical user interface |
+| spaCy | Natural language processing and capitalization |
+| N-gram Language Models | Word prediction |
+| JSON | Dataset and model storage |
+| Git and GitHub | Version control and project hosting |
+
+## Project Architecture
+
+The project combines a Python-based desktop interface with NLP processing and a C++ prediction implementation.
+
+```text
+                 User Input
+                     |
+                     v
+          PySide6 Desktop Interface
+                     |
+                     v
+             Text Processing
+                     |
+          +----------+----------+
+          |          |          |
+          v          v          v
+       Spell     Capitalization  Medical
+      Correction   Processing   Vocabulary
+          |          |          |
+          +----------+----------+
+                     |
+                     v
+              N-gram Prediction
+                     |
+          +----------+----------+
+          |          |          |
+          v          v          v
+        Unigram    Bigram     Trigram
+          |          |          |
+          +----------+----------+
+                     |
+                     v
+            Suggested Words
+             and Phrases
+                     |
+                     v
+              User Selection
+```
+
+The C++ implementation is also included as a separate prediction component.
+
+## Supported Medical Departments
+
+The vocabulary dataset includes terminology and phrases across multiple specialties, including:
+
+- General Medicine
+- Cardiology
+- Neurology
+- Orthopedics
+- Radiology
+- Ultrasound
+- Echocardiography
+- X-ray
+- CT Imaging
+- MRI
+- Obstetrics and Gynecology
+- Pediatrics
+- Oncology
+- Emergency Medicine
+- Gastroenterology
+- Nephrology
+- Dermatology
+- Ophthalmology
+- And other hospital departments
 
 ## Project Structure
 
@@ -38,9 +108,11 @@ The project is intended as a text-entry assistance tool, not a medical diagnosti
 NGram-Predictive-Keyboard/
 │
 ├── cpp/
-│   ├── nlohmann/
+│   ├── json_test.cpp
+│   ├── predict.cpp
 │   ├── read_model.cpp
-│   └── predict.cpp
+│   └── nlohmann/
+│       └── json.hpp
 │
 ├── dataset/
 │   ├── training_corpus.txt
@@ -54,20 +126,22 @@ NGram-Predictive-Keyboard/
 │   └── ngram_model.json
 │
 ├── python/
+│   ├── app.py
+│   ├── capitalization.py
 │   ├── preprocess.py
-│   ├── calculate_probabilities.py
+│   ├── train_model.py
 │   ├── export_model.py
+│   ├── calculate_probabilities.py
 │   ├── spell_corrector.py
 │   ├── spell_service.py
-│   └── capitalization.py
-│
-├── tests/
+│   └── keyboard_component/
 │
 ├── .gitignore
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
-## Installation
+## Installation and Setup
 
 ### 1. Clone the repository
 
@@ -75,7 +149,7 @@ NGram-Predictive-Keyboard/
 git clone https://github.com/krishnapriyavishnu36-sys/medical-predictive-keyboard.git
 ```
 
-### 2. Open the project
+### 2. Navigate to the project directory
 
 ```bash
 cd medical-predictive-keyboard
@@ -87,56 +161,73 @@ cd medical-predictive-keyboard
 python -m venv .venv
 ```
 
-### 4. Activate the environment
+### 4. Activate the virtual environment
 
-Windows:
+Windows PowerShell:
 
-```bash
-.venv\Scripts\activate
+```powershell
+.\.venv\Scripts\Activate.ps1
 ```
 
 ### 5. Install dependencies
 
 ```bash
-pip install PySide6 spacy
+pip install -r requirements.txt
 ```
 
-Download the English spaCy model:
-
-```bash
-python -m spacy download en_core_web_sm
-```
-
-## Running the Application
-
-Run the desktop application from the project root:
+### 6. Run the desktop application
 
 ```bash
 python desktop/main.py
 ```
 
-## How It Works
+**Requirements:**
+- Windows
+- Python 3.11 or compatible version
+- C++ compiler (for building and running the C++ component)
 
-1. The N-gram model uses previously observed word sequences to predict likely next words.
-2. The medical vocabulary component retrieves relevant terms and phrases for the selected department.
-3. The prediction engine combines these suggestions.
-4. The PySide6 interface displays suggestions in a floating keyboard window.
-5. The user selects a suitable suggestion to insert into the text.
+## How N-gram Prediction Works
 
-## Medical Safety
+The system uses three types of N-gram language models:
 
-This project provides text suggestions only. It does not interpret medical images, diagnose diseases, or determine clinical findings.
+**Unigram:** Predicts words based on individual word frequency.
 
-All medical terms and suggested annotations must be reviewed and verified by qualified healthcare professionals before use in clinical documentation.
+**Bigram:** Predicts the next word using the previous word.
 
-Do not enter real patient-identifiable information into public datasets or repositories.
+**Trigram:** Predicts the next word using the previous two words.
+
+The prediction system prioritizes longer context when available, using trigram predictions first, followed by bigram and unigram fallback.
+
+This approach helps generate context-aware word suggestions.
+
+## Future Enhancements
+
+- Integration with medical imaging software.
+- Floating keyboard support for ultrasound, X-ray, CT, and MRI annotation workflows.
+- Expanded medical vocabulary and specialty-specific language models.
+- Improved context-aware medical phrase prediction.
+- Advanced NLP models and transformer-based prediction.
+- More efficient C++ and Python integration.
+- Customizable medical dictionaries.
 
 ## Project Status
 
-This project is under active development. Future improvements may include enhanced medical language prediction, additional department-specific vocabularies, and integration with medical imaging software.
+**Development stage:** Prototype / Active Development
+
+The current implementation includes a desktop predictive keyboard, N-gram-based suggestions, medical terminology support, spelling correction, and capitalization functionality.
+
+Medical imaging workflow integration is a future development goal.
 
 ## Author
 
 **Krishna Priya Babu**
 
-GitHub: [krishnapriyavishnu36-sys](https://github.com/krishnapriyavishnu36-sys)
+GitHub: [@krishnapriyavishnu36-sys](https://github.com/krishnapriyavishnu36-sys)
+
+## License
+
+This project is currently available for educational and research purposes. A formal open-source license can be added when selected.
+
+---
+
+*Building intelligent text-entry assistance for medical documentation and imaging workflows.*
